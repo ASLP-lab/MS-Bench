@@ -5,17 +5,13 @@ from pathlib import Path
 
 import pytest
 
-DEFAULT_DATA = Path("/home/work_nfs13/cjhe/MultiSpeaker-ASR-bench/huggingface_release/MS-Bench")
-
 
 def _data_dir() -> Path | None:
     value = os.environ.get("MSBENCH_DATA_DIR")
-    if value:
-        path = Path(value)
-        return path if path.is_dir() else None
-    if DEFAULT_DATA.is_dir():
-        return DEFAULT_DATA
-    return None
+    if not value:
+        return None
+    path = Path(value)
+    return path if path.is_dir() else None
 
 
 @pytest.fixture(scope="session")

@@ -269,10 +269,7 @@ python -m pytest -q
 MSBENCH_DATA_DIR=/path/to/MS-Bench python -m pytest -q tests/test_real_data.py
 ```
 
-The metric backend is pinned to `meeteval==0.4.3` + md-eval-22. A
-maintainer-only reconciliation test (`tests/test_reconcile_v2.py`) is skipped
-by default; it runs only when `MSBENCH_RECONCILE=1` is set and the maintainer
-reference artifacts are available locally.
+The metric backend is pinned to `meeteval==0.4.3` + md-eval-22.
 
 ## Citation
 
