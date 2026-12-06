@@ -2,6 +2,8 @@
 
 This document records only protocol details confirmed by the current paper draft and repository data. Unknown details are left explicit.
 
+The executable implementation and input/output contract are in [`msbench_eval/`](../msbench_eval/): see the [toolkit README](../msbench_eval/README.md) and the [I/O specification](../msbench_eval/docs/io_spec.md).
+
 ## Metrics
 
 - **DER** measures speaker diarization error with a 0.5-second collar.
@@ -37,6 +39,8 @@ Significance markers reproduce Table 2 of the author-confirmed 2026-10-04 draft.
 
 ## Details still required for exact reproduction
 
+The toolkit documents its own choices for text normalization/tokenization, scoring tools and aggregation; these choices still need to be checked against the paper draft for bit-exact reproduction.
+
 - Model and API version identifiers and evaluation dates
 - Audio resampling and channel-selection commands
 - Text normalization and language-specific tokenization
@@ -44,4 +48,4 @@ Significance markers reproduce Table 2 of the author-confirmed 2026-10-04 draft.
 - Aggregation formula and bootstrap cluster unit
 - Per-system inference-unit manifests
 
-No executable scoring command is provided until those details and the scoring implementation are available.
+The standalone toolkit in [`msbench_eval/`](../msbench_eval/) provides an executable scoring implementation; exact reproduction of the paper table still requires the details above.

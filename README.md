@@ -78,6 +78,42 @@ DER evaluates diarization (0.5-second collar); cpWER evaluates speaker-attribute
 
 **MOSS-Transcribe-Diarize-Pro achieves the lowest error on all four metrics**, followed by MOSS-Transcribe-Diarize. MOSS-Transcribe-Diarize and the cascaded system have no excluded units, highlighting the importance of output robustness alongside accuracy. Similar DERs can still mask substantial differences in speaker-attributed transcription, as seen for Qwen3.8-Omni-Flash and pyannote+Qwen3-ASR.
 
+## Evaluation Toolkit
+
+The standalone toolkit in [`msbench_eval/`](msbench_eval/) implements the evaluation protocol used in this benchmark. It reports **DER** (0.5-second collar), **cpWER**, **tcpWER** (5-second collar), and speaker-agnostic **WER**, together with the **Excluded unit** and **Soft-degradation unit** counts. Results are written per unit, per recording, per source dataset, and per condition tier.
+
+The toolkit performs chunking and scoring only; it does not run model inference. For recordings that exceed a model's per-request input limit, it provides **silence-aware chunking** based on the reference TextGrids.
+
+### Quick start
+
+```bash
+# Python >= 3.9; DER additionally requires perl
+pip install -e msbench_eval
+
+# Download the benchmark (or pass a local directory via --data-dir)
+msbench-eval download --out ./MS-Bench
+
+# Optional: chunk recordings for a model with a shorter input limit
+msbench-eval prepare --data-dir ./MS-Bench --out ./chunks_5min --max-duration 300
+
+# Run your model, write one unified prediction JSONL per inference unit, then score
+msbench-eval score \
+  --predictions pred.jsonl \
+  --data-dir ./MS-Bench \
+  --out ./results/MyModel \
+  --system MyModel
+```
+
+Predictions contain one JSON object per inference unit:
+
+```json
+{"recording_id": "aishell4::M_R003S01C01", "unit_id": "M_R003S01C01",
+ "language": "Chinese",
+ "segments": [{"start": 1.2, "end": 3.4, "speaker": "S1", "text": "你好"}]}
+```
+
+Metrics are stored as [0,1] fractions in `overall.json` and displayed as percentages. See [`msbench_eval/README.md`](msbench_eval/README.md) for the full workflow and [`msbench_eval/docs/io_spec.md`](msbench_eval/docs/io_spec.md) for the input/output contract, metric settings, and unit-accounting rules.
+
 ## Condition-wise Analysis
 
 **Condition-wise diagnostic results across the seven evaluated systems.** Entries report paired error-rate differences (Δ, in percentage points) or Spearman correlations (ρ); **\*** marks statistical significance.
