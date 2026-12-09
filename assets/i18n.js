@@ -70,7 +70,6 @@ const ZH = {
   "Diagnostic dimension": "分析维度",
   "Key finding": "分析结论",
   "Audio examples": "音频示例",
-  "Choose a sample from the list or scroll between samples. Play the audio to follow the reference and compare two models.": "从列表选择示例，或上下滚动切换。播放音频时，参考文本与两个模型的字幕会同步跟随，便于对照。",
   "Condition-stratified evaluation for multi-speaker ASR.": "面向多说话人语音识别的条件分层评测。",
   "GitHub repository": "GitHub 仓库",
   "ASLP Lab, Northwestern Polytechnical University": "西北工业大学 ASLP 实验室",
@@ -97,14 +96,10 @@ const ZH = {
   "Chinese and English": "中文和英文",
   "Chinese": "中文",
   "English": "英文",
-  "German": "德语",
-  "French": "法语",
   "Spanish": "西班牙语",
   "Italian": "意大利语",
   "Japanese": "日语",
-  "Korean": "韩语",
   "Portuguese": "葡萄牙语",
-  "Russian": "俄语",
   "Meetings": "会议",
   "Conversational speech": "自然对话",
   "Media content": "媒体内容",
@@ -125,7 +120,6 @@ const ZH = {
   "Not evaluated": "未参与评测",
   "fixed domain [-1, 1]": "固定范围 [-1, 1]",
   "Spearman ρ": "Spearman ρ",
-  "significant as reported in paper": "论文报告为显著",
   "significant": "显著",
   "Recording condition values": "录音条件测量值",
   "Reference audio": "参考音频",
@@ -187,19 +181,13 @@ const ZH = {
   "Complete condition space": "全部录音",
   "Weighted by recording duration for the selected recordings": "按已选录音的时长加权",
   "Benchmark value reported in the paper": "论文报告的基准统计值",
-  "Data could not be loaded": "数据加载失败",
   "Retry": "重试",
   "Meeting": "会议",
   "Tutoring dialogue": "课堂对话",
   "Podcast": "播客",
-  "Film Chinese": "中文影视",
   "Dinner-party conversation": "聚餐交谈",
   "In-vehicle conversation": "车内交谈",
-  "Multi-character film dialogue": "多人影视对白",
-  "Group meeting": "会议",
   "Live-stream dialogue": "直播对话",
-  "Workplace meeting": "会议",
-  "Science-fiction dialogue": "科幻影视对白",
   "Natural conversation": "自然交谈",
   "Loading condition distributions...": "正在加载条件分布…",
   "Loading scenario description...": "正在加载场景说明…",
@@ -223,7 +211,6 @@ const ZH = {
   "Chinese film dialogue with multiple characters and degraded acoustic quality.": "包含多位角色的中文影视对白，背景声音较复杂。",
   "Four speakers converse in English around a dinner table, with overlapping speech.": "四人围桌用英语交谈，偶有插话和重叠。",
   "A two-speaker Chinese conversation recorded inside a vehicle.": "两位说话人在车内用中文交谈。",
-  "Chinese film dialogue with nine reference speakers and frequent turn changes.": "包含九位参考说话人、轮换频繁的中文影视对白。",
   "A four-speaker Chinese meeting with 63.64% recording-level overlap.": "四人中文会议，抢话和插话较多，整段录音的重叠率为 63.64%。",
   "A two-speaker Chinese live-stream interaction with no overlapping speech.": "双人中文直播对话，语音没有重叠。",
   "Seven speakers discuss amusement-park complaints in English, with 61.81% recording-level overlap.": "七人用英语讨论游乐园的投诉处理，发言交叠较多。",
@@ -249,8 +236,7 @@ const ZH = {
   "More speakers are associated with greater attribution difficulty after controlling for dataset and overlap. The association is positive in all six evaluated systems and significant in four.": "排除数据集差异和重叠因素的影响后，说话人数越多，模型越容易分错说话人。六个参评系统均呈正相关，其中四个达到显著水平。",
   "Choose a sample and compare the reference with two models. Click any transcript line to play from that point. Scroll within a transcript to browse freely; click a line or enable following to resume automatic scrolling.": "选择一段音频，边听边对照参考文本和模型转写。点击任意一句字幕，就能从对应位置开始播放。手动滚动可自由浏览；点击句子或恢复“自动跟随”后，字幕会继续随音频滚动。",
   "Film": "影视剧",
-  "A four-speaker English meeting with modest overlap and longer intervals between turns.": "四人英文会议，语音重叠较少，发言之间的间隔相对较长。",
-  "A two-speaker Chinese live-streaming interaction with no overlap and low speaker similarity.": "双人中文直播对话，两人的声音差异较大，语音没有重叠。"
+  "A four-speaker English meeting with modest overlap and longer intervals between turns.": "四人英文会议，语音重叠较少，发言之间的间隔相对较长。"
 };
 const textSources = new WeakMap();
 const attributeSources = new WeakMap();
@@ -357,7 +343,6 @@ function setLanguage(next,updateURL=true) {
   try { localStorage.setItem(prefKey,language); } catch {}
   if (updateURL) { const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(history.state,'',url); }
   updateControl();translate(document.documentElement);
-  window.dispatchEvent(new CustomEvent('msbench:languagechange',{detail:{language}}));
 }
 const pending=new Set();let scheduled=false;
 const observer=new MutationObserver(records=>{
@@ -371,6 +356,4 @@ setLanguage(language,false);
 observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','alt','placeholder']});
 document.querySelector('[data-language-toggle]')?.addEventListener('click',()=>setLanguage(language==='en'?'zh':'en'));
 window.addEventListener('popstate',()=>{const lang=new URL(location.href).searchParams.get('lang');if(['en','zh'].includes(lang)&&lang!==language)setLanguage(lang,false);});
-window.MSBenchI18n={message,setLanguage,refresh:()=>translate(document.documentElement),get language(){return language;}};
-
 })();

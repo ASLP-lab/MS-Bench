@@ -1,7 +1,5 @@
 "use strict";
 
-document.documentElement.classList.add("js");
-
 const DATA_ROOT = "demo-data";
 const DATA_VERSION = "20261113-model-examples";
 const AXES = ["P", "O", "S", "T", "N"];
@@ -31,10 +29,10 @@ const ACOUSTIC_LABELS = {
 };
 // Presentation groups only; canonical scenario labels and condition IDs remain stable.
 const SCENARIO_GROUPS = [
-  { name: "Meetings", sources: ["Meeting"], description: "Meeting discussions." },
-  { name: "Conversational speech", sources: ["Conversation", "Dinner-party conversations", "In-vehicle interactions", "Smart-glasses interactions"], description: "Dinner-party conversations, in-vehicle exchanges, and other everyday dialogue." },
-  { name: "Media content", sources: ["Films and television content", "Podcasts", "Live-streaming content"], description: "Podcasts, films and television, and live-streaming content." },
-  { name: "Classroom interactions", sources: ["Educational content"], description: "Classroom teaching, tutoring, and teacher-student dialogue." }
+  { name: "Meetings", sources: ["Meeting"] },
+  { name: "Conversational speech", sources: ["Conversation", "Dinner-party conversations", "In-vehicle interactions", "Smart-glasses interactions"] },
+  { name: "Media content", sources: ["Films and television content", "Podcasts", "Live-streaming content"] },
+  { name: "Classroom interactions", sources: ["Educational content"] }
 ];
 const SPEAKER_COLORS = ["#245f93", "#8a5b65", "#507c70", "#8a744a", "#655c86", "#5e7484", "#8b6750", "#526b92", "#6f7960", "#80627e", "#4e7c83", "#7c6c58", "#596d5e", "#77647f"];
 const state = {
@@ -51,7 +49,6 @@ const state = {
   sort: { key: "cpwer", direction: "asc" },
   diagnostic: "overlap",
   diagnosticAnimation: null,
-  matched: [],
   activeAudio: null,
   currentSampleSlug: null,
   loopSample: false,
@@ -85,14 +82,6 @@ function median(values) {
   const sorted = [...values].sort((a, b) => a - b);
   const middle = Math.floor(sorted.length / 2);
   return sorted.length % 2 ? sorted[middle] : (sorted[middle - 1] + sorted[middle]) / 2;
-}
-
-function countBy(items, key) {
-  return items.reduce((result, item) => {
-    const value = typeof key === "function" ? key(item) : item[key];
-    result[value] = (result[value] || 0) + 1;
-    return result;
-  }, {});
 }
 
 function versioned(path) {
@@ -703,7 +692,6 @@ function renderExplorer() {
   if (!state.metadata) return;
   const active = AXES.filter(axis => state.filters[axis]);
   const matched = state.metadata.filter(item => active.every(axis => item.conditions[axis] === state.filters[axis]));
-  state.matched = matched;
   const matchedSeconds = matched.reduce((sum, item) => sum + item.duration_seconds, 0);
   $$('[data-axis]').forEach(button => {
     const { axis, value } = button.dataset;
@@ -889,8 +877,6 @@ function setupInteractions() {
     event.preventDefault();
     activateDiagnostic(items[next].dataset.diagnostic, true);
   });
-  $$('[data-analysis-link]').forEach(link => link.addEventListener("click", () => activateDiagnostic(link.dataset.analysisLink)));
-
 }
 
 function setupSectionObserver() {

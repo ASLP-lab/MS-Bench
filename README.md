@@ -26,11 +26,11 @@ The leaderboard, detailed evaluation results, and Condition Explorer are availab
 
 ## Benchmark Overview
 
-MS-Bench contains **32.72 hours** of audio. Individual recordings range from **1.38 to 159.07 minutes**, with a median duration of **16.50 minutes**. It covers **five condition dimensions**, **2–14 speakers** per recording, and a **duration-weighted average overlap ratio of 21.87%**. We evaluate **seven systems** on the benchmark.
+MS-Bench contains **32.63 hours** of audio. Individual recordings range from **1.38 to 159.07 minutes**, with a median duration of **16.47 minutes**. It covers **five condition dimensions**, **2–14 speakers** per recording, and a **duration-weighted average overlap ratio of 21.87%**. We evaluate **seven systems** on the benchmark.
 
 | Total duration | Condition dimensions | Speakers | Duration-weighted overlap | Evaluated systems |
 |:--:|:--:|:--:|:--:|:--:|
-| **32.72 h** | **5** | **2–14** | **21.87%** | **7** |
+| **32.63 h** | **5** | **2–14** | **21.87%** | **7** |
 
 The benchmark spans **meetings**; **spontaneous conversations**, including dinner-party conversations, in-vehicle exchanges, and other everyday dialogue; **media content**, including podcasts, films and television, and live streams; and **classroom interactions**, including teaching and teacher–student dialogue. Audio is captured using mobile phones, smart glasses, in-vehicle microphones, and a variety of microphone arrays. The recordings primarily contain Chinese and English speech, with additional samples in Portuguese, Japanese, Italian, Thai, and Spanish.
 
@@ -53,7 +53,7 @@ Each tier shows its condition range, recording count, and percentage of the 99 r
 | **P: Speaker number**<br><sub>Number of reference speakers</sub> | **P0**<br><sub>2 speakers</sub><br><sub>27 / 27.3%</sub> | **P1**<br><sub>3-4 speakers</sub><br><sub>29 / 29.3%</sub> | **P2**<br><sub>5-8 speakers</sub><br><sub>33 / 33.3%</sub> | **P3**<br><sub>≥9 speakers</sub><br><sub>10 / 10.1%</sub> | - |
 | **O: Overlap ratio**<br><sub>Recording-level overlap</sub> | **O0**<br><sub>0</sub><br><sub>23 / 23.2%</sub> | **O1**<br><sub>(0, 0.10)</sub><br><sub>22 / 22.2%</sub> | **O2**<br><sub>[0.10, 0.20)</sub><br><sub>10 / 10.1%</sub> | **O3**<br><sub>[0.20, 0.40)</sub><br><sub>26 / 26.3%</sub> | **O4**<br><sub>[0.40, 1.00]</sub><br><sub>18 / 18.2%</sub> |
 | **S: Speaker similarity**<br><sub>Maximum pairwise cosine similarity</sub> | **S0**<br><sub>[0.00, 0.32)</sub><br><sub>9 / 9.1%</sub> | **S1**<br><sub>[0.32, 0.49)</sub><br><sub>12 / 12.1%</sub> | **S2**<br><sub>[0.49, 0.65)</sub><br><sub>31 / 31.3%</sub> | **S3**<br><sub>[0.65, 1.00]</sub><br><sub>47 / 47.5%</sub> | - |
-| **T: Speaker turn interval**<br><sub>25th percentile; higher tiers mean shorter intervals</sub> | **T0**<br><sub>≥0.45 s</sub><br><sub>10 / 10.1%</sub> | **T1**<br><sub>[0.15, 0.45) s</sub><br><sub>14 / 14.1%</sub> | **T2**<br><sub>[0.06, 0.15) s</sub><br><sub>42 / 42.4%</sub> | **T3**<br><sub>[0.00, 0.06) s</sub><br><sub>33 / 33.3%</sub> | - |
+| **T: Speaker turn interval**<br><sub>25th percentile; higher tiers mean shorter intervals</sub> | **T0**<br><sub>≥0.45 s</sub><br><sub>10 / 10.1%</sub> | **T1**<br><sub>[0.15, 0.45) s</sub><br><sub>16 / 16.2%</sub> | **T2**<br><sub>[0.06, 0.15) s</sub><br><sub>39 / 39.4%</sub> | **T3**<br><sub>[0.00, 0.06) s</sub><br><sub>34 / 34.3%</sub> | - |
 | **N: Acoustic quality**<br><sub>d_N; higher tiers mean poorer quality</sub> | **N0**<br><sub>[0.00, 0.27)</sub><br><sub>7 / 7.1%</sub> | **N1**<br><sub>[0.27, 0.51)</sub><br><sub>5 / 5.1%</sub> | **N2**<br><sub>[0.51, 0.74)</sub><br><sub>25 / 25.3%</sub> | **N3**<br><sub>[0.74, 1.00]</sub><br><sub>62 / 62.6%</sub> | - |
 
 View the interactive condition distributions on the [demo page](https://aslp-lab.github.io/MS-Bench/demo.html#overview).
@@ -156,3 +156,22 @@ Metrics are stored as [0,1] fractions in `overall.json` and displayed as percent
 - **Speaker number:** Higher speaker counts are associated with greater attribution difficulty after controlling for dataset and overlap, significantly in four of six systems.
 
 Explore the results interactively on the [project page](https://aslp-lab.github.io/MS-Bench/).
+
+## Data Sources
+
+MS-Bench draws on both open-source and internal multi-speaker test sets. The source datasets, their licenses, and references are listed below.
+
+| Test set | Source | License | Citation |
+|:--|:--|:--|:--|
+| AISHELL-4 | [OpenSLR 111](https://www.openslr.org/111/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Fu et al., Interspeech 2021](https://www.isca-archive.org/interspeech_2021/fu21b_interspeech.html) |
+| AMI | [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) | [CC BY 4.0](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml) | [Carletta, Language Resources and Evaluation 2007](https://doi.org/10.1007/s10579-007-9040-x) |
+| AISHELL-5 | [OpenSLR 159](https://www.openslr.org/159/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Dai et al., Interspeech 2025](https://www.isca-archive.org/interspeech_2025/dai25c_interspeech.html) |
+| AliMeeting | [OpenSLR 119](https://www.openslr.org/119/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Yu et al., ICASSP 2022](https://arxiv.org/abs/2110.07393) |
+| MagicData-RAMC | [OpenSLR 123](https://www.openslr.org/123/) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) | [Yang et al., arXiv 2022](https://arxiv.org/abs/2203.16844) |
+| MLC-SLM | [Eval annotations](https://huggingface.co/datasets/bsmu/MLC-SLM-Eval) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)| [Mu et al., arXiv 2025](https://arxiv.org/abs/2509.13785) |
+| CHiME-6 | [OpenSLR 150](https://www.openslr.org/150/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Barker et al., Interspeech 2018](https://www.isca-archive.org/interspeech_2018/barker18_interspeech.html); [Watanabe et al., CHiME 2020](https://www.isca-archive.org/chime_2020/watanabe20b_chime.html) |
+| NOTSOFAR-1 | [Microsoft NOTSOFAR-1](https://github.com/microsoft/NOTSOFAR1-Challenge) | [CC BY 4.0](https://github.com/microsoft/NOTSOFAR1-Challenge/blob/main/DATA_LICENSE) | [Vinnikov et al., Interspeech 2024](https://www.isca-archive.org/interspeech_2024/vinnikov24_interspeech.html) |
+| DiPCo | [Amazon DiPCo](https://www.amazon.science/publications/dipco-dinner-party-corpus) | [CDLA-Permissive-1.0](https://cdla.dev/permissive-1-0/) | [Van Segbroeck et al., Interspeech 2020](https://www.isca-archive.org/interspeech_2020/segbroeck20_interspeech.html) |
+| REAL-T | [REAL-T on Hugging Face](https://huggingface.co/datasets/REAL-TSE/REAL-T) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Li et al., Interspeech 2025](https://www.isca-archive.org/interspeech_2025/li25da_interspeech.html); [Wang et al., arXiv 2026](https://arxiv.org/abs/2607.15198) |
+
+**Internal test sets:** Recordings spanning films and television, meetings, casual conversations, education, and live streaming.
