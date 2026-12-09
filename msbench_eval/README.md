@@ -209,10 +209,12 @@ Reference and hypothesis share the same function.
 
 ## Data and IDs
 
-HF files are key-only (e.g. `wav/S01.wav`), while GitHub
-`benchmark/metadata.jsonl` uses `recording_id` as `dataset::key`. In the HF
-release, Real-TSE keys were renamed (`中国人__ -> Chinese__`,
-`外国人__ -> English__`). The toolkit accepts any of the following and
+HF files are key-only (e.g. `wav/S01.wav`). The official metadata is a JSON
+array at [`metadata/metadata.json`](https://huggingface.co/datasets/ASLP-lab/MS-Bench/blob/main/metadata/metadata.json),
+mirrored in this repository as `benchmark/metadata.json`. The toolkit's bundled
+manifest also retains source `dataset::key` IDs and recording context absent
+from the official JSON. In the HF release, Real-TSE keys were renamed
+(`中国人__ -> Chinese__`, `外国人__ -> English__`). The toolkit accepts any of the following and
 normalizes it:
 
 - HF key: `Chinese__20260511下午-4`, `S01`, `MTG_32041`
@@ -220,7 +222,7 @@ normalizes it:
 - Prepared-package flat stem: `Real-TSE-Challenge__zh__20260511pm-2`
 
 The 99-row mapping lives in `msbench_eval/data/recordings.jsonl` and can be
-regenerated from the GitHub metadata:
+updated from the official HF metadata while retaining the bundled recording context:
 
 ```bash
 python tools/build_recordings_manifest.py

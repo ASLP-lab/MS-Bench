@@ -8,8 +8,10 @@ The benchmark is distributed as a Hugging Face dataset with this layout::
 
 ``data/recordings.jsonl`` inside this package is the canonical manifest: one
 row per recording, with the HF key, the source ``dataset::key`` recording id,
-language, conditions and duration.  It is generated from the MS-Bench GitHub
-``benchmark/metadata.jsonl`` (see ``tools/build_recordings_manifest.py``).
+language, conditions and duration. Measurements and condition codes come from
+the official HF ``metadata/metadata.json`` (mirrored at ``benchmark/metadata.json``).
+The manifest also retains source IDs, durations and other context not published
+in that JSON (see ``tools/build_recordings_manifest.py``).
 """
 from __future__ import annotations
 
@@ -98,6 +100,33 @@ def load_records(path: str | Path | None = None) -> list[dict]:
             f"found {len(records)}; regenerate it with tools/build_recordings_manifest.py"
         )
     return records
+
+
+def merge_hf_metadata(metadata: list[dict], records: list[dict]) -> list[dict]:
+    """Apply official HF measurements/codes while retaining recording context.
+
+    Duration, source IDs, language, scenario, device and the original candidate-
+    pool acoustic difficulty are absent from HF metadata. Keep those manifest
+    fields rather than deriving new percentiles from the 99-recording subset.
+    """
+    if not isinstance(metadata, list):
+        raise ValueError("HF metadata must be a JSON array")
+    context = {row["key"]: row for row in records}
+    keys = [row["key"] for row in metadata]
+    if len(context) != len(records) or len(set(keys)) != len(keys):
+        raise ValueError("duplicate recording keys in metadata or context")
+    if set(keys) != set(context):
+        raise ValueError("HF metadata and recording context must contain the same keys")
+    axes = {"P": "speaker number", "O": "overlap ratio",
+            "S": "speaker similarity", "T": "speaker turn interval",
+            "N": "acoustic quality"}
+    return [{**context[row["key"]],
+             "num_speakers": row["num_speakers"],
+             "overlap_ratio": row["overlap"]["ratio"],
+             "speaker_similarity_max": row["speaker_similarity"]["max"],
+             "speaker_switch_q25": row["speaker_switch_time"]["q25"],
+             "conditions": {axis: row[field] for axis, field in axes.items()}}
+            for row in metadata]
 
 
 def build_alias_index(records: list[dict]) -> dict[str, dict]:

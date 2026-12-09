@@ -14,7 +14,7 @@ EXPECTED_TIERS = {
     "P": {"P0": 27, "P1": 29, "P2": 33, "P3": 10},
     "O": {"O0": 23, "O1": 22, "O2": 10, "O3": 26, "O4": 18},
     "S": {"S0": 9, "S1": 12, "S2": 31, "S3": 47},
-    "T": {"T0": 10, "T1": 14, "T2": 42, "T3": 33},
+    "T": {"T0": 10, "T1": 16, "T2": 39, "T3": 34},
     "N": {"N0": 7, "N1": 5, "N2": 25, "N3": 62},
 }
 EXPECTED_SYSTEMS = ["moss_pro", "moss", "qwen_omni", "vibevoice", "pyannote_qwen", "doubao", "soulx"]
@@ -82,7 +82,7 @@ def main() -> None:
     sample = json.loads(SAMPLE.read_text(encoding="utf-8"))
     summary = json.loads(SUMMARY.read_text(encoding="utf-8"))
     if sample != derived_sample:
-        fail("demo-data/sample_metadata.json is not derived from benchmark/metadata.jsonl")
+        fail("demo-data/sample_metadata.json is not derived from benchmark/metadata.json")
     for key in ("recordings", "language_distribution", "scenario_distribution", "condition_distribution"):
         if summary[key] != derived_summary[key]:
             fail(f"demo-data/summary.json mismatch: {key}")
@@ -120,8 +120,12 @@ def main() -> None:
             fail(f"Unknown representative recording_id: {recording_id}")
         if example["conditions"] != canonical[recording_id]["conditions"]:
             fail(f"{recording_id}: representative conditions differ from canonical metadata")
+        if example.get("key") != canonical[recording_id]["key"]:
+            fail(f"{recording_id}: example key differs from official HF metadata")
         for field in ("audio", "textgrid"):
             asset = ROOT / example[field]
+            if asset.stem != example["key"]:
+                fail(f"{recording_id}: {field} filename must use its official HF key")
             if not asset.is_file():
                 fail(f"{recording_id}: missing {field} asset {example[field]}")
         for field in ("num_speakers", "overlap_ratio", "speaker_similarity_max", "speaker_switch_q25", "noise_difficulty"):

@@ -17,6 +17,8 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from build_demo_data import load_rows
+
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT.parent
 sys.path.insert(0, str(WORKSPACE))
@@ -26,29 +28,29 @@ from pipeline.tools.parser_textgrid import merge_intervals, parse_textgrid
 # many-speakers samples are deliberately omitted. Titles describe content within the four scenario groups.
 CASE_SPECS = [
     ("meeting", "aishell4::M_R003S01C01", "Meeting",
-     "A Chinese team discussion recorded with a far-field microphone array.", "meeting-aishell4.mp3"),
+     "A Chinese team discussion recorded with a far-field microphone array."),
     ("education", "SmoothConv_DuplexConv::1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active", "Tutoring dialogue",
-     "A Chinese tutoring interaction with teacher-student dialogue.", "education-smoothconv.mp3"),
+     "A Chinese tutoring interaction with teacher-student dialogue."),
     ("podcast", "BenchFilms_ZH::part004_e12074b4", "Podcast",
-     "Two speakers discuss a film and its characters in a Chinese podcast.", "podcast-benchzh.mp3"),
+     "Two speakers discuss a film and its characters in a Chinese podcast."),
     ("film", "BenchFilms_ZH::000049_part018", "Film",
-     "Chinese film dialogue with multiple characters and degraded acoustic quality.", "film-benchfilms.mp3"),
+     "Chinese film dialogue with multiple characters and degraded acoustic quality."),
     ("dinner", "dipco_eval_U01_CH1::S06", "Dinner-party conversation",
-     "Four speakers converse in English around a dinner table, with overlapping speech.", "dinner-party-dipco.mp3"),
+     "Four speakers converse in English around a dinner table, with overlapping speech."),
     ("vehicle", "aishell5_DX01C01::eval1-013-DX01C01", "In-vehicle conversation",
-     "A two-speaker Chinese conversation recorded inside a vehicle.", "in-vehicle.mp3"),
+     "A two-speaker Chinese conversation recorded inside a vehicle."),
     ("english-ami", "ami_array1-01::ES2014d", "Meeting",
-     "A four-speaker English meeting with modest overlap and longer intervals between turns.", "english-ami-meeting.mp3"),
+     "A four-speaker English meeting with modest overlap and longer intervals between turns."),
     ("heavy-overlap", "alimeeting_far::R8005_M8009", "Meeting",
-     "A four-speaker Chinese meeting with 63.64% recording-level overlap.", "heavy-overlap-alimeeting.mp3"),
+     "A four-speaker Chinese meeting with 63.64% recording-level overlap."),
     ("livestream", "SmoothConv_DuplexConv::1767604747_yZ95W3sEa9_seg91_92_93_active", "Live-stream dialogue",
-     "A two-speaker Chinese live-stream interaction with no overlapping speech.", "livestream-discussion.mp3"),
+     "A two-speaker Chinese live-stream interaction with no overlapping speech."),
     ("english-meeting", "notsofar_1::MTG_32110", "Meeting",
-     "Seven speakers discuss amusement-park complaints in English, with 61.81% recording-level overlap.", "english-workplace-meeting.mp3"),
+     "Seven speakers discuss amusement-park complaints in English, with 61.81% recording-level overlap."),
     ("english-film", "BenchFilms_ZH::000102_part014", "Film",
-     "English science-fiction film dialogue with fourteen reference speakers.", "english-science-fiction.mp3"),
+     "English science-fiction film dialogue with fourteen reference speakers."),
     ("english-conversation", "MLC-SLM_Workshop-Evaluation_Set_1::English__1126_003_phone", "Natural conversation",
-     "Two speakers discuss films and television in English, with no overlap and high acoustic quality.", "english-everyday-conversation.mp3"),
+     "Two speakers discuss films and television in English, with no overlap and high acoustic quality."),
 ]
 METRICS_PATH = WORKSPACE / "OpenSource-TestSets/all_testsets_all_metrics.jsonl"
 
@@ -185,32 +187,29 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--encode-audio", action="store_true", help="Encode missing audio or audio whose selected duration changed")
     args = parser.parse_args()
-    metadata = {row["recording_id"]: row for row in
-                map(json.loads, (ROOT / "benchmark/metadata.jsonl").read_text().splitlines())}
+    metadata = {row["recording_id"]: row for row in load_rows()}
     destination = ROOT / "demo-data/representative_examples.json"
     metrics = {(row["source_dataset"], row["key"]): row for row in
                map(json.loads, METRICS_PATH.read_text().splitlines())}
     examples = []
-    for slug, recording_id, title, description, audio_name in CASE_SPECS:
+    for slug, recording_id, title, description in CASE_SPECS:
         row = metadata[recording_id]
+        hf_key = row["key"]
+        audio_name = f"{hf_key}.mp3"
         dataset, key = recording_id.split("::", 1)
         measurement = metrics[dataset, key]
-        measured = {"overlap_ratio": measurement["overlap_ratio"],
-                    "speaker_similarity_max": measurement["speaker_similarity"]["max"],
-                    "speaker_switch_q25": measurement["speaker_switch_time"]["q25"]}
-        for field, value in measured.items():
-            if not math.isclose(value, row[field], abs_tol=1e-6):
-                raise ValueError(f"{recording_id}: source measurement {field} differs from benchmark metadata")
-        example = {"slug": slug, "recording_id": recording_id, "title": title,
+        measured = {field: row[field] for field in
+                    ("overlap_ratio", "speaker_similarity_max", "speaker_switch_q25")}
+        example = {"slug": slug, "key": hf_key, "recording_id": recording_id, "title": title,
                    "description": description,
                    "audio": f"assets/audio/{audio_name}",
                    **{field: row[field] for field in ("language", "scenario", "recording_device", "conditions")},
                    "stats": {"num_speakers": row["num_speakers"], **measured, "noise_difficulty": row["noise_difficulty"]},
-                   "stats_source": {"path": str(METRICS_PATH.relative_to(WORKSPACE)),
-                                    "source_dataset": dataset, "key": key,
+                   "stats_source": {"path": "benchmark/metadata.json",
+                                    "source_dataset": dataset, "key": hf_key,
                                     "source_num_speakers": measurement["num_speakers"],
-                                    "speaker_number": "corrected_reference",
-                                    "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"}}
+                                    "speaker_number": "official_hf_metadata",
+                                    "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"}}
         examples.append(example)
         grid = WORKSPACE / "challenge100_v2_textgrids" / f"{dataset}__{key}.TextGrid"
         _, _, corrected = parse_textgrid(grid)
@@ -231,7 +230,7 @@ def main() -> None:
             subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(audio),
                             "-t", str(duration), "-map", "0:a:0", "-ac", "1", "-ar", "16000",
                             "-codec:a", "libmp3lame", "-b:a", "64k", str(encoded)], check=True)
-        example["textgrid"] = f"assets/textgrids/{grid.name}"
+        example["textgrid"] = f"assets/textgrids/{hf_key}.TextGrid"
         shutil.copyfile(grid, ROOT / example["textgrid"])
         duration = example["clip_duration_seconds"]
         example["clip_start_seconds"] = 0.0

@@ -1,7 +1,7 @@
 "use strict";
 
 const DATA_ROOT = "demo-data";
-const DATA_VERSION = "20261113-model-examples";
+const DATA_VERSION = "20261209-hf-metadata";
 const AXES = ["P", "O", "S", "T", "N"];
 const AXIS_META = {
   P: { name: "Speaker number", icon: "users", hint: "How many people are speaking", definition: "Number of reference speakers in each recording, grouped into predefined ranges." },

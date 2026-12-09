@@ -4,7 +4,7 @@
     "recording_id": "aishell4::M_R003S01C01",
     "title": "Meeting",
     "description": "A Chinese team discussion recorded with a far-field microphone array.",
-    "audio": "assets/audio/meeting-aishell4.mp3",
+    "audio": "assets/audio/M_R003S01C01.mp3",
     "language": "Chinese",
     "scenario": "Meeting",
     "recording_device": "8-channel circular microphone array",
@@ -23,17 +23,17 @@
       "noise_difficulty": 0.8968705547652915
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "aishell4",
       "key": "M_R003S01C01",
       "source_num_speakers": 6,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 2282.21,
     "audio_scope": "excerpt",
     "clip_duration_seconds": 299.9,
-    "textgrid": "assets/textgrids/aishell4__M_R003S01C01.TextGrid",
+    "textgrid": "assets/textgrids/M_R003S01C01.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -350,14 +350,15 @@
         "start": 258.94053,
         "end": 274.04055
       }
-    ]
+    ],
+    "key": "M_R003S01C01"
   },
   {
     "slug": "education",
     "recording_id": "SmoothConv_DuplexConv::1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active",
     "title": "Tutoring dialogue",
     "description": "A Chinese tutoring interaction with teacher-student dialogue.",
-    "audio": "assets/audio/education-smoothconv.mp3",
+    "audio": "assets/audio/1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active.mp3",
     "language": "Chinese",
     "scenario": "Educational content",
     "recording_device": "multi-channel digital audio capture",
@@ -376,17 +377,17 @@
       "noise_difficulty": 0.24110953058321472
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "SmoothConv_DuplexConv",
       "key": "1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active",
       "source_num_speakers": 3,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 90.768,
     "audio_scope": "full_recording",
     "clip_duration_seconds": 90.768,
-    "textgrid": "assets/textgrids/SmoothConv_DuplexConv__1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active.TextGrid",
+    "textgrid": "assets/textgrids/1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -589,14 +590,15 @@
         "start": 83.022902,
         "end": 83.725283
       }
-    ]
+    ],
+    "key": "1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active"
   },
   {
     "slug": "podcast",
     "recording_id": "BenchFilms_ZH::part004_e12074b4",
     "title": "Podcast",
     "description": "Two speakers discuss a film and its characters in a Chinese podcast.",
-    "audio": "assets/audio/podcast-benchzh.mp3",
+    "audio": "assets/audio/part004_e12074b4.mp3",
     "language": "Chinese",
     "scenario": "Podcasts",
     "recording_device": "media source soundtrack",
@@ -611,21 +613,21 @@
       "num_speakers": 2,
       "overlap_ratio": 0.00857,
       "speaker_similarity_max": 0.909934,
-      "speaker_switch_q25": 0.02625,
+      "speaker_switch_q25": 0.00775,
       "noise_difficulty": 0.10668563300142253
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "BenchFilms_ZH",
       "key": "part004_e12074b4",
       "source_num_speakers": 3,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 373.03,
     "audio_scope": "full_recording",
     "clip_duration_seconds": 373.03,
-    "textgrid": "assets/textgrids/BenchFilms_ZH__part004_e12074b4.TextGrid",
+    "textgrid": "assets/textgrids/part004_e12074b4.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -1312,14 +1314,15 @@
         "start": 200.13,
         "end": 213.837
       }
-    ]
+    ],
+    "key": "part004_e12074b4"
   },
   {
     "slug": "film",
     "recording_id": "BenchFilms_ZH::000049_part018",
     "title": "Film",
     "description": "Chinese film dialogue with multiple characters and degraded acoustic quality.",
-    "audio": "assets/audio/film-benchfilms.mp3",
+    "audio": "assets/audio/000049_part018.mp3",
     "language": "Chinese",
     "scenario": "Films and television content",
     "recording_device": "media source soundtrack",
@@ -1327,28 +1330,28 @@
       "P": "P2",
       "O": "O1",
       "S": "S3",
-      "T": "T2",
+      "T": "T3",
       "N": "N3"
     },
     "stats": {
       "num_speakers": 8,
       "overlap_ratio": 7.4e-05,
       "speaker_similarity_max": 0.815854,
-      "speaker_switch_q25": 0.082,
+      "speaker_switch_q25": 0.058,
       "noise_difficulty": 0.9740398293029872
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "BenchFilms_ZH",
       "key": "000049_part018",
       "source_num_speakers": 9,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 296.635,
     "audio_scope": "full_recording",
     "clip_duration_seconds": 296.635,
-    "textgrid": "assets/textgrids/BenchFilms_ZH__000049_part018.TextGrid",
+    "textgrid": "assets/textgrids/000049_part018.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -1617,14 +1620,15 @@
         "start": 239.11,
         "end": 247.121
       }
-    ]
+    ],
+    "key": "000049_part018"
   },
   {
     "slug": "dinner",
     "recording_id": "dipco_eval_U01_CH1::S06",
     "title": "Dinner-party conversation",
     "description": "Four speakers converse in English around a dinner table, with overlapping speech.",
-    "audio": "assets/audio/dinner-party-dipco.mp3",
+    "audio": "assets/audio/S06.mp3",
     "language": "English",
     "scenario": "Dinner-party conversations",
     "recording_device": "7-microphone far-field array (U01, channel 1)",
@@ -1643,17 +1647,17 @@
       "noise_difficulty": 0.8879800853485064
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "dipco_eval_U01_CH1",
       "key": "S06",
       "source_num_speakers": 4,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 1204.5625,
     "audio_scope": "excerpt",
     "clip_duration_seconds": 299.9,
-    "textgrid": "assets/textgrids/dipco_eval_U01_CH1__S06.TextGrid",
+    "textgrid": "assets/textgrids/S06.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -3475,14 +3479,15 @@
         "start": 3.47,
         "end": 12.42
       }
-    ]
+    ],
+    "key": "S06"
   },
   {
     "slug": "vehicle",
     "recording_id": "aishell5_DX01C01::eval1-013-DX01C01",
     "title": "In-vehicle conversation",
     "description": "A two-speaker Chinese conversation recorded inside a vehicle.",
-    "audio": "assets/audio/in-vehicle.mp3",
+    "audio": "assets/audio/eval1-013-DX01C01.mp3",
     "language": "Chinese",
     "scenario": "In-vehicle interactions",
     "recording_device": "in-car far-field microphone (DX01, channel 1)",
@@ -3501,17 +3506,17 @@
       "noise_difficulty": 0.9377667140825036
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "aishell5_DX01C01",
       "key": "eval1-013-DX01C01",
       "source_num_speakers": 2,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 665.741375,
     "audio_scope": "excerpt",
     "clip_duration_seconds": 299.9,
-    "textgrid": "assets/textgrids/aishell5_DX01C01__eval1-013-DX01C01.TextGrid",
+    "textgrid": "assets/textgrids/eval1-013-DX01C01.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -4392,14 +4397,15 @@
         "start": 109.64,
         "end": 123.23
       }
-    ]
+    ],
+    "key": "eval1-013-DX01C01"
   },
   {
     "slug": "english-ami",
     "recording_id": "ami_array1-01::ES2014d",
     "title": "Meeting",
     "description": "A four-speaker English meeting with modest overlap and longer intervals between turns.",
-    "audio": "assets/audio/english-ami-meeting.mp3",
+    "audio": "assets/audio/ES2014d.mp3",
     "language": "English",
     "scenario": "Meeting",
     "recording_device": "tabletop microphone array (Array1, channel 01)",
@@ -4418,17 +4424,17 @@
       "noise_difficulty": 0.8531294452347084
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "ami_array1-01",
       "key": "ES2014d",
       "source_num_speakers": 4,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 2911.36,
     "audio_scope": "excerpt",
     "clip_duration_seconds": 299.9,
-    "textgrid": "assets/textgrids/ami_array1-01__ES2014d.TextGrid",
+    "textgrid": "assets/textgrids/ES2014d.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -5168,14 +5174,15 @@
         "start": 203.344,
         "end": 207.472
       }
-    ]
+    ],
+    "key": "ES2014d"
   },
   {
     "slug": "heavy-overlap",
     "recording_id": "alimeeting_far::R8005_M8009",
     "title": "Meeting",
     "description": "A four-speaker Chinese meeting with 63.64% recording-level overlap.",
-    "audio": "assets/audio/heavy-overlap-alimeeting.mp3",
+    "audio": "assets/audio/R8005_M8009.mp3",
     "language": "Chinese",
     "scenario": "Meeting",
     "recording_device": "8-channel far-field microphone array",
@@ -5194,17 +5201,17 @@
       "noise_difficulty": 0.817923186344239
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "alimeeting_far",
       "key": "R8005_M8009",
       "source_num_speakers": 4,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 1776.99,
     "audio_scope": "excerpt",
     "clip_duration_seconds": 299.9,
-    "textgrid": "assets/textgrids/alimeeting_far__R8005_M8009.TextGrid",
+    "textgrid": "assets/textgrids/R8005_M8009.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -8851,14 +8858,15 @@
         "start": 248.59,
         "end": 261.6
       }
-    ]
+    ],
+    "key": "R8005_M8009"
   },
   {
     "slug": "livestream",
     "recording_id": "SmoothConv_DuplexConv::1767604747_yZ95W3sEa9_seg91_92_93_active",
     "title": "Live-stream dialogue",
     "description": "A two-speaker Chinese live-stream interaction with no overlapping speech.",
-    "audio": "assets/audio/livestream-discussion.mp3",
+    "audio": "assets/audio/1767604747_yZ95W3sEa9_seg91_92_93_active.mp3",
     "language": "Chinese",
     "scenario": "Live-streaming content",
     "recording_device": "multi-channel digital audio capture",
@@ -8877,17 +8885,17 @@
       "noise_difficulty": 0.6557610241820768
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "SmoothConv_DuplexConv",
       "key": "1767604747_yZ95W3sEa9_seg91_92_93_active",
       "source_num_speakers": 2,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 108.368,
     "audio_scope": "full_recording",
     "clip_duration_seconds": 108.368,
-    "textgrid": "assets/textgrids/SmoothConv_DuplexConv__1767604747_yZ95W3sEa9_seg91_92_93_active.TextGrid",
+    "textgrid": "assets/textgrids/1767604747_yZ95W3sEa9_seg91_92_93_active.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -9092,14 +9100,15 @@
         "start": 81.735421,
         "end": 86.354794
       }
-    ]
+    ],
+    "key": "1767604747_yZ95W3sEa9_seg91_92_93_active"
   },
   {
     "slug": "english-meeting",
     "recording_id": "notsofar_1::MTG_32110",
     "title": "Meeting",
     "description": "Seven speakers discuss amusement-park complaints in English, with 61.81% recording-level overlap.",
-    "audio": "assets/audio/english-workplace-meeting.mp3",
+    "audio": "assets/audio/MTG_32110.mp3",
     "language": "English",
     "scenario": "Meeting",
     "recording_device": "commercial far-field single-channel meeting device",
@@ -9118,17 +9127,17 @@
       "noise_difficulty": 0.8556187766714083
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "notsofar_1",
       "key": "MTG_32110",
       "source_num_speakers": 7,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 478.702625,
     "audio_scope": "full_recording",
     "clip_duration_seconds": 478.702625,
-    "textgrid": "assets/textgrids/notsofar_1__MTG_32110.TextGrid",
+    "textgrid": "assets/textgrids/MTG_32110.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -22721,14 +22730,15 @@
         "start": 248.26,
         "end": 250.61
       }
-    ]
+    ],
+    "key": "MTG_32110"
   },
   {
     "slug": "english-film",
     "recording_id": "BenchFilms_ZH::000102_part014",
     "title": "Film",
     "description": "English science-fiction film dialogue with fourteen reference speakers.",
-    "audio": "assets/audio/english-science-fiction.mp3",
+    "audio": "assets/audio/000102_part014.mp3",
     "language": "English",
     "scenario": "Films and television content",
     "recording_device": "media source soundtrack",
@@ -22743,21 +22753,21 @@
       "num_speakers": 14,
       "overlap_ratio": 0.009068,
       "speaker_similarity_max": 0.676018,
-      "speaker_switch_q25": 0.0925,
+      "speaker_switch_q25": 0.09825,
       "noise_difficulty": 0.6703413940256046
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "BenchFilms_ZH",
       "key": "000102_part014",
       "source_num_speakers": 15,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 365.03,
     "audio_scope": "full_recording",
     "clip_duration_seconds": 365.03,
-    "textgrid": "assets/textgrids/BenchFilms_ZH__000102_part014.TextGrid",
+    "textgrid": "assets/textgrids/000102_part014.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -23504,14 +23514,15 @@
         "start": 295.352,
         "end": 297.993
       }
-    ]
+    ],
+    "key": "000102_part014"
   },
   {
     "slug": "english-conversation",
     "recording_id": "MLC-SLM_Workshop-Evaluation_Set_1::English__1126_003_phone",
     "title": "Natural conversation",
     "description": "Two speakers discuss films and television in English, with no overlap and high acoustic quality.",
-    "audio": "assets/audio/english-everyday-conversation.mp3",
+    "audio": "assets/audio/English__1126_003_phone.mp3",
     "language": "English",
     "scenario": "Conversation",
     "recording_device": "mobile phone",
@@ -23530,17 +23541,17 @@
       "noise_difficulty": 0.05049786628733999
     },
     "stats_source": {
-      "path": "OpenSource-TestSets/all_testsets_all_metrics.jsonl",
+      "path": "benchmark/metadata.json",
       "source_dataset": "MLC-SLM_Workshop-Evaluation_Set_1",
       "key": "English__1126_003_phone",
       "source_num_speakers": 2,
-      "speaker_number": "corrected_reference",
-      "acoustic_degradation": "benchmark/metadata.jsonl:noise_difficulty"
+      "speaker_number": "official_hf_metadata",
+      "acoustic_degradation": "msbench_eval/msbench_eval/data/recordings.jsonl:noise_difficulty"
     },
     "source_duration_seconds": 1875.319188,
     "audio_scope": "excerpt",
     "clip_duration_seconds": 299.9,
-    "textgrid": "assets/textgrids/MLC-SLM_Workshop-Evaluation_Set_1__English__1126_003_phone.TextGrid",
+    "textgrid": "assets/textgrids/English__1126_003_phone.TextGrid",
     "clip_start_seconds": 0.0,
     "timeline": [
       {
@@ -23991,6 +24002,7 @@
         "start": 69.533566,
         "end": 77.044821
       }
-    ]
+    ],
+    "key": "English__1126_003_phone"
   }
 ]

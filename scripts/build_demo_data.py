@@ -1,28 +1,33 @@
 #!/usr/bin/env python3
-"""Derive front-end recording metadata and summary from canonical metadata.jsonl."""
+"""Derive front-end data from official HF metadata and recording context."""
 
 from __future__ import annotations
 
 import argparse
 import json
 import statistics
+import sys
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "benchmark" / "metadata.jsonl"
+sys.path.insert(0, str(ROOT / "msbench_eval"))
+from msbench_eval.data import load_records, merge_hf_metadata
+
+SOURCE = ROOT / "benchmark" / "metadata.json"
 SAMPLE = ROOT / "demo-data" / "sample_metadata.json"
 SUMMARY = ROOT / "demo-data" / "summary.json"
 AXES = "POSTN"
 
 
 def load_rows() -> list[dict]:
-    return [json.loads(line) for line in SOURCE.read_text(encoding="utf-8").splitlines() if line.strip()]
+    return merge_hf_metadata(json.loads(SOURCE.read_text(encoding="utf-8")), load_records())
 
 
 def derive(rows: list[dict]) -> tuple[list[dict], dict]:
     durations = [row["duration_seconds"] for row in rows]
     sample = [{
+        "key": row["key"],
         "recording_id": row["recording_id"],
         "source_dataset": row["source_dataset"],
         "language": row["language"],

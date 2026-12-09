@@ -1,0 +1,4556 @@
+[
+  {
+    "key": "M_R003S01C01",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 0.055924,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.299581,
+      "max": 0.620441,
+      "mean": 0.424531
+    },
+    "speaker_switch_time": {
+      "count": 71,
+      "min": 0.0,
+      "max": 9.07002,
+      "mean": 0.547387,
+      "median": 0.18,
+      "q25": 0.023567
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4845447207699454,
+        "dnsmos_sig": 1.9575836129969455,
+        "dnsmos_bak": 1.7583447288864051
+      },
+      "nisqa": {
+        "nisqa_mos": 1.33874,
+        "nisqa_noi": 1.930218,
+        "nisqa_dis": 3.878707,
+        "nisqa_col": 1.800415,
+        "nisqa_loud": 1.618366
+      },
+      "utmosv2": 2.68359375,
+      "wada_snr": 0.4097477389999996
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "M_R003S05C01",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 0.063975,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.325447,
+      "max": 0.556259,
+      "mean": 0.41958
+    },
+    "speaker_switch_time": {
+      "count": 127,
+      "min": 0.0,
+      "max": 7.68,
+      "mean": 0.683264,
+      "median": 0.316809,
+      "q25": 0.036311
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5807943716503363,
+        "dnsmos_sig": 2.068894835908949,
+        "dnsmos_bak": 1.7930551773093524
+      },
+      "nisqa": {
+        "nisqa_mos": 1.43103,
+        "nisqa_noi": 1.78344,
+        "nisqa_dis": 3.91161,
+        "nisqa_col": 2.27093,
+        "nisqa_loud": 1.773155
+      },
+      "utmosv2": 1.810546875,
+      "wada_snr": 0.4097477389999996
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "S01",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.284968,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.402875,
+      "max": 0.588607,
+      "mean": 0.487451
+    },
+    "speaker_switch_time": {
+      "count": 1460,
+      "min": 0.0,
+      "max": 25.59,
+      "mean": 0.983116,
+      "median": 0.375,
+      "q25": 0.12
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.198797635436666,
+        "dnsmos_sig": 1.3864469416582978,
+        "dnsmos_bak": 1.2813530499022212
+      },
+      "nisqa": {
+        "nisqa_mos": 1.13418,
+        "nisqa_noi": 1.593301,
+        "nisqa_dis": 2.797467,
+        "nisqa_col": 1.881794,
+        "nisqa_loud": 1.890659
+      },
+      "utmosv2": 1.302734375,
+      "wada_snr": 34.71459494358154
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "S06",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.269426,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.37107,
+      "max": 0.767128,
+      "mean": 0.597078
+    },
+    "speaker_switch_time": {
+      "count": 50,
+      "min": 0.02,
+      "max": 6.68,
+      "mean": 0.831,
+      "median": 0.49,
+      "q25": 0.13
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5187726958674013,
+        "dnsmos_sig": 2.131117919364113,
+        "dnsmos_bak": 2.199941022336887
+      },
+      "nisqa": {
+        "nisqa_mos": 1.341501,
+        "nisqa_noi": 2.575368,
+        "nisqa_dis": 3.681907,
+        "nisqa_col": 2.437254,
+        "nisqa_loud": 1.418397
+      },
+      "utmosv2": 2.318359375,
+      "wada_snr": 11.955032498253601
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "S_R004S04C01",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.000344,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.300786,
+      "max": 0.584717,
+      "mean": 0.419281
+    },
+    "speaker_switch_time": {
+      "count": 18,
+      "min": 0.00375,
+      "max": 11.28999,
+      "mean": 1.764248,
+      "median": 0.568125,
+      "q25": 0.034375
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.2616537313409326,
+        "dnsmos_sig": 2.771097297575661,
+        "dnsmos_bak": 3.1912319539384355
+      },
+      "nisqa": {
+        "nisqa_mos": 2.29884,
+        "nisqa_noi": 2.759432,
+        "nisqa_dis": 3.869701,
+        "nisqa_col": 2.503513,
+        "nisqa_loud": 2.299761
+      },
+      "utmosv2": 0.447509765625,
+      "wada_snr": 0.40974773899999983
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "M_R003S02C01",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 0.090435,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.283153,
+      "max": 0.543482,
+      "mean": 0.428653
+    },
+    "speaker_switch_time": {
+      "count": 74,
+      "min": 0.0,
+      "max": 8.04114,
+      "mean": 0.858237,
+      "median": 0.414833,
+      "q25": 0.103273
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4800231400431811,
+        "dnsmos_sig": 1.9515960293379004,
+        "dnsmos_bak": 1.7392957917993561
+      },
+      "nisqa": {
+        "nisqa_mos": 1.349862,
+        "nisqa_noi": 1.916647,
+        "nisqa_dis": 3.867214,
+        "nisqa_col": 1.802557,
+        "nisqa_loud": 1.614006
+      },
+      "utmosv2": 1.5537109375,
+      "wada_snr": 0.4097477389999996
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32054",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.318362,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.369592,
+      "max": 0.753819,
+      "mean": 0.554869
+    },
+    "speaker_switch_time": {
+      "count": 17,
+      "min": 0.01,
+      "max": 0.51,
+      "mean": 0.161235,
+      "median": 0.11,
+      "q25": 0.04
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3519644521091416,
+        "dnsmos_sig": 1.6100950788423474,
+        "dnsmos_bak": 1.6320554760543549
+      },
+      "nisqa": {
+        "nisqa_mos": 1.457571,
+        "nisqa_noi": 1.827117,
+        "nisqa_dis": 2.367603,
+        "nisqa_col": 2.170296,
+        "nisqa_loud": 2.649392
+      },
+      "utmosv2": 1.1025390625,
+      "wada_snr": 13.631151819525977
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "S_R003S04C01",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.130942,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.269381,
+      "max": 0.546792,
+      "mean": 0.381058
+    },
+    "speaker_switch_time": {
+      "count": 106,
+      "min": 0.0,
+      "max": 3.864498,
+      "mean": 0.305297,
+      "median": 0.128079,
+      "q25": 0.027786
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.148612235151063,
+        "dnsmos_sig": 2.780837316219346,
+        "dnsmos_bak": 2.7926156015677006
+      },
+      "nisqa": {
+        "nisqa_mos": 2.322844,
+        "nisqa_noi": 2.595611,
+        "nisqa_dis": 3.764712,
+        "nisqa_col": 2.460152,
+        "nisqa_loud": 2.364356
+      },
+      "utmosv2": 1.2509765625,
+      "wada_snr": 0.4097477389999997
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O2",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "part003_92c4be65",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.011065,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.132694,
+      "max": 0.937313,
+      "mean": 0.387345
+    },
+    "speaker_switch_time": {
+      "count": 27,
+      "min": 0.0,
+      "max": 0.394,
+      "mean": 0.107296,
+      "median": 0.063,
+      "q25": 0.0275
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 3.285971313133792,
+        "dnsmos_sig": 3.639463952160538,
+        "dnsmos_bak": 3.930238939875399
+      },
+      "nisqa": {
+        "nisqa_mos": 4.202022,
+        "nisqa_noi": 4.239042,
+        "nisqa_dis": 4.217275,
+        "nisqa_col": 3.942566,
+        "nisqa_loud": 4.179275
+      },
+      "utmosv2": 3.064453125,
+      "wada_snr": 33.97633634317022
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N0"
+  },
+  {
+    "key": "MTG_32047",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.207663,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.384559,
+      "max": 0.807671,
+      "mean": 0.56794
+    },
+    "speaker_switch_time": {
+      "count": 16,
+      "min": 0.0,
+      "max": 0.46,
+      "mean": 0.166875,
+      "median": 0.14,
+      "q25": 0.0425
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4599395561294546,
+        "dnsmos_sig": 1.7440244238395977,
+        "dnsmos_bak": 1.8265056847539791
+      },
+      "nisqa": {
+        "nisqa_mos": 1.616235,
+        "nisqa_noi": 1.934123,
+        "nisqa_dis": 3.00907,
+        "nisqa_col": 2.214324,
+        "nisqa_loud": 2.445336
+      },
+      "utmosv2": 1.259765625,
+      "wada_snr": 13.938328924829968
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "L_R003S04C02",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 0.024979,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.263467,
+      "max": 0.641654,
+      "mean": 0.45173
+    },
+    "speaker_switch_time": {
+      "count": 78,
+      "min": 0.01338,
+      "max": 4.26499,
+      "mean": 0.793963,
+      "median": 0.385,
+      "q25": 0.131492
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3976609867289198,
+        "dnsmos_sig": 1.8271638994282675,
+        "dnsmos_bak": 1.6346664484041602
+      },
+      "nisqa": {
+        "nisqa_mos": 1.713656,
+        "nisqa_noi": 2.13801,
+        "nisqa_dis": 3.913123,
+        "nisqa_col": 2.117443,
+        "nisqa_loud": 1.947614
+      },
+      "utmosv2": 1.1572265625,
+      "wada_snr": 0.4097477389999995
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32052",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.406915,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.402024,
+      "max": 0.709479,
+      "mean": 0.56312
+    },
+    "speaker_switch_time": {
+      "count": 15,
+      "min": 0.0,
+      "max": 1.09,
+      "mean": 0.204667,
+      "median": 0.13,
+      "q25": 0.05
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.278043103501949,
+        "dnsmos_sig": 1.4618014899873326,
+        "dnsmos_bak": 1.5061753909646438
+      },
+      "nisqa": {
+        "nisqa_mos": 1.486925,
+        "nisqa_noi": 1.827662,
+        "nisqa_dis": 2.677193,
+        "nisqa_col": 2.246548,
+        "nisqa_loud": 2.546113
+      },
+      "utmosv2": 1.6044921875,
+      "wada_snr": 12.950223144850492
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "000049_part018",
+    "num_speakers": 8,
+    "overlap": {
+      "ratio": 7.4e-05,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.114821,
+      "max": 0.815854,
+      "mean": 0.387405
+    },
+    "speaker_switch_time": {
+      "count": 17,
+      "min": 0.001,
+      "max": 50.719,
+      "mean": 9.763118,
+      "median": 2.924,
+      "q25": 0.058
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.215982801431096,
+        "dnsmos_sig": 1.3428347278009436,
+        "dnsmos_bak": 1.3185175275601602
+      },
+      "nisqa": {
+        "nisqa_mos": 1.16613,
+        "nisqa_noi": 1.413466,
+        "nisqa_dis": 2.682835,
+        "nisqa_col": 2.013792,
+        "nisqa_loud": 2.139777
+      },
+      "utmosv2": 1.5185546875,
+      "wada_snr": 12.3676755905134
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32110",
+    "num_speakers": 7,
+    "overlap": {
+      "ratio": 0.618089,
+      "num_speakers": {
+        "min": 2,
+        "max": 6,
+        "range": "2-6"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.292747,
+      "max": 0.649862,
+      "mean": 0.454015
+    },
+    "speaker_switch_time": {
+      "count": 20,
+      "min": 0.0,
+      "max": 0.4,
+      "mean": 0.1275,
+      "median": 0.1,
+      "q25": 0.0475
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5782854732580187,
+        "dnsmos_sig": 2.137767036979224,
+        "dnsmos_bak": 1.7577835124810106
+      },
+      "nisqa": {
+        "nisqa_mos": 1.456205,
+        "nisqa_noi": 1.748457,
+        "nisqa_dis": 2.354385,
+        "nisqa_col": 2.309921,
+        "nisqa_loud": 2.743286
+      },
+      "utmosv2": 1.8544921875,
+      "wada_snr": 11.56669187644901
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32190",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 0.251208,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.233885,
+      "max": 0.675343,
+      "mean": 0.443915
+    },
+    "speaker_switch_time": {
+      "count": 12,
+      "min": 0.0,
+      "max": 0.82,
+      "mean": 0.29,
+      "median": 0.095,
+      "q25": 0.03
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.1110692106328153,
+        "dnsmos_sig": 2.8721352250029772,
+        "dnsmos_bak": 2.4667476627482827
+      },
+      "nisqa": {
+        "nisqa_mos": 1.787464,
+        "nisqa_noi": 2.166039,
+        "nisqa_dis": 3.086009,
+        "nisqa_col": 2.498711,
+        "nisqa_loud": 2.899237
+      },
+      "utmosv2": 2.23046875,
+      "wada_snr": 17.81325883164118
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "S03",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.31921,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.404129,
+      "max": 0.737383,
+      "mean": 0.538945
+    },
+    "speaker_switch_time": {
+      "count": 95,
+      "min": 0.0,
+      "max": 16.44,
+      "mean": 1.427789,
+      "median": 0.5,
+      "q25": 0.18
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5167919368448195,
+        "dnsmos_sig": 2.12902739001604,
+        "dnsmos_bak": 2.233446050983246
+      },
+      "nisqa": {
+        "nisqa_mos": 1.285235,
+        "nisqa_noi": 2.70561,
+        "nisqa_dis": 3.652718,
+        "nisqa_col": 2.366828,
+        "nisqa_loud": 1.374035
+      },
+      "utmosv2": 1.9794921875,
+      "wada_snr": 14.967839605883203
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "S07",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.325225,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.24766,
+      "max": 0.70989,
+      "mean": 0.457114
+    },
+    "speaker_switch_time": {
+      "count": 35,
+      "min": 0.03,
+      "max": 1.88,
+      "mean": 0.456,
+      "median": 0.28,
+      "q25": 0.165
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4803189328844177,
+        "dnsmos_sig": 2.1576592586563574,
+        "dnsmos_bak": 2.1740264197287464
+      },
+      "nisqa": {
+        "nisqa_mos": 1.330597,
+        "nisqa_noi": 2.539976,
+        "nisqa_dis": 3.650198,
+        "nisqa_col": 2.334085,
+        "nisqa_loud": 1.440943
+      },
+      "utmosv2": 2.380859375,
+      "wada_snr": 10.581142633833988
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32106",
+    "num_speakers": 7,
+    "overlap": {
+      "ratio": 0.369348,
+      "num_speakers": {
+        "min": 2,
+        "max": 6,
+        "range": "2-6"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.176906,
+      "max": 0.625121,
+      "mean": 0.407456
+    },
+    "speaker_switch_time": {
+      "count": 20,
+      "min": 0.01,
+      "max": 1.44,
+      "mean": 0.2416,
+      "median": 0.075,
+      "q25": 0.04075
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.6038123397004733,
+        "dnsmos_sig": 2.09444893478288,
+        "dnsmos_bak": 1.8855794614296764
+      },
+      "nisqa": {
+        "nisqa_mos": 1.580949,
+        "nisqa_noi": 1.883608,
+        "nisqa_dis": 2.395349,
+        "nisqa_col": 2.25949,
+        "nisqa_loud": 2.779443
+      },
+      "utmosv2": 1.390625,
+      "wada_snr": 13.455663033711813
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "R8005_M8007",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.468388,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.324407,
+      "max": 0.534298,
+      "mean": 0.42466
+    },
+    "speaker_switch_time": {
+      "count": 55,
+      "min": 0.0,
+      "max": 1.5,
+      "mean": 0.299818,
+      "median": 0.24,
+      "q25": 0.075
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3689826279765933,
+        "dnsmos_sig": 1.7246517240680421,
+        "dnsmos_bak": 1.479818743829197
+      },
+      "nisqa": {
+        "nisqa_mos": 1.744675,
+        "nisqa_noi": 1.974755,
+        "nisqa_dis": 3.734729,
+        "nisqa_col": 2.562873,
+        "nisqa_loud": 2.235179
+      },
+      "utmosv2": 1.2255859375,
+      "wada_snr": 0.05445150815201481
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "000028_part018",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 5.9e-05,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.203654,
+      "max": 0.85474,
+      "mean": 0.518432
+    },
+    "speaker_switch_time": {
+      "count": 34,
+      "min": 0.0,
+      "max": 43.301,
+      "mean": 6.120647,
+      "median": 2.1365,
+      "q25": 0.1985
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.1003032599359592,
+        "dnsmos_sig": 1.2156256041939923,
+        "dnsmos_bak": 1.1797499063713506
+      },
+      "nisqa": {
+        "nisqa_mos": 0.573323,
+        "nisqa_noi": 1.193443,
+        "nisqa_dis": 2.41207,
+        "nisqa_col": 1.369123,
+        "nisqa_loud": 1.208747
+      },
+      "utmosv2": 2.185546875,
+      "wada_snr": 3.9537151998590057
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32041",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.43703,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.091939,
+      "max": 0.65551,
+      "mean": 0.431103
+    },
+    "speaker_switch_time": {
+      "count": 22,
+      "min": 0.01,
+      "max": 0.92,
+      "mean": 0.272727,
+      "median": 0.195,
+      "q25": 0.065
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3054139074664284,
+        "dnsmos_sig": 1.5036146022067067,
+        "dnsmos_bak": 1.524725782114022
+      },
+      "nisqa": {
+        "nisqa_mos": 1.518084,
+        "nisqa_noi": 1.888672,
+        "nisqa_dis": 2.834905,
+        "nisqa_col": 2.205326,
+        "nisqa_loud": 2.504333
+      },
+      "utmosv2": 1.7939453125,
+      "wada_snr": 12.652372802481583
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32093",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.489092,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.415059,
+      "max": 0.658749,
+      "mean": 0.49532
+    },
+    "speaker_switch_time": {
+      "count": 8,
+      "min": 0.0,
+      "max": 0.43,
+      "mean": 0.1725,
+      "median": 0.14,
+      "q25": 0.0825
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.2840010727593205,
+        "dnsmos_sig": 1.5478070265130297,
+        "dnsmos_bak": 1.4736063296754298
+      },
+      "nisqa": {
+        "nisqa_mos": 1.286495,
+        "nisqa_noi": 1.773824,
+        "nisqa_dis": 2.252691,
+        "nisqa_col": 2.094843,
+        "nisqa_loud": 2.541197
+      },
+      "utmosv2": 1.2763671875,
+      "wada_snr": 12.063011072811358
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32092",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.13583,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.468036,
+      "max": 0.760775,
+      "mean": 0.554269
+    },
+    "speaker_switch_time": {
+      "count": 22,
+      "min": 0.02,
+      "max": 1.1,
+      "mean": 0.300955,
+      "median": 0.2055,
+      "q25": 0.0425
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.289732019100946,
+        "dnsmos_sig": 1.4550956580283034,
+        "dnsmos_bak": 1.5813683112694927
+      },
+      "nisqa": {
+        "nisqa_mos": 1.870238,
+        "nisqa_noi": 2.154929,
+        "nisqa_dis": 3.281238,
+        "nisqa_col": 2.359978,
+        "nisqa_loud": 2.545355
+      },
+      "utmosv2": 1.896484375,
+      "wada_snr": 17.446586280436815
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O2",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32050",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.416024,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.448303,
+      "max": 0.681234,
+      "mean": 0.570701
+    },
+    "speaker_switch_time": {
+      "count": 20,
+      "min": 0.0,
+      "max": 0.51,
+      "mean": 0.184,
+      "median": 0.14,
+      "q25": 0.085
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.2781602984283402,
+        "dnsmos_sig": 1.4766151260048377,
+        "dnsmos_bak": 1.467976346447972
+      },
+      "nisqa": {
+        "nisqa_mos": 1.538519,
+        "nisqa_noi": 1.864549,
+        "nisqa_dis": 2.554514,
+        "nisqa_col": 2.245234,
+        "nisqa_loud": 2.657158
+      },
+      "utmosv2": 1.826171875,
+      "wada_snr": 12.312453384740362
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32048",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.340363,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.395886,
+      "max": 0.727398,
+      "mean": 0.549402
+    },
+    "speaker_switch_time": {
+      "count": 6,
+      "min": 0.0,
+      "max": 0.83,
+      "mean": 0.23,
+      "median": 0.13,
+      "q25": 0.1025
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3856668185169927,
+        "dnsmos_sig": 1.6899521790332601,
+        "dnsmos_bak": 1.6645637403435067
+      },
+      "nisqa": {
+        "nisqa_mos": 1.534274,
+        "nisqa_noi": 1.901412,
+        "nisqa_dis": 2.66314,
+        "nisqa_col": 2.258665,
+        "nisqa_loud": 2.680497
+      },
+      "utmosv2": 1.5205078125,
+      "wada_snr": 13.228544950328743
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__20260511下午-4",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.358798,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.348998,
+      "max": 0.6803,
+      "mean": 0.478969
+    },
+    "speaker_switch_time": {
+      "count": 97,
+      "min": 0.0,
+      "max": 5.23,
+      "mean": 0.799072,
+      "median": 0.42,
+      "q25": 0.14
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.268752155686064,
+        "dnsmos_sig": 1.5259791719350548,
+        "dnsmos_bak": 1.3192238608181925
+      },
+      "nisqa": {
+        "nisqa_mos": 1.681749,
+        "nisqa_noi": 1.699218,
+        "nisqa_dis": 3.820593,
+        "nisqa_col": 2.696818,
+        "nisqa_loud": 2.328449
+      },
+      "utmosv2": 2.587890625,
+      "wada_snr": 11.18524379412132
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "EN2002b",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.251526,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.380924,
+      "max": 0.736808,
+      "mean": 0.499426
+    },
+    "speaker_switch_time": {
+      "count": 104,
+      "min": 0.0,
+      "max": 29.032,
+      "mean": 2.014029,
+      "median": 0.7125,
+      "q25": 0.27125
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5791837108583613,
+        "dnsmos_sig": 2.038761258538474,
+        "dnsmos_bak": 2.3264105969070754
+      },
+      "nisqa": {
+        "nisqa_mos": 1.596107,
+        "nisqa_noi": 2.536333,
+        "nisqa_dis": 3.657209,
+        "nisqa_col": 2.614082,
+        "nisqa_loud": 1.606904
+      },
+      "utmosv2": 1.546875,
+      "wada_snr": 15.540006223732163
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__260407-5",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.534663,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.424686,
+      "max": 0.495323,
+      "mean": 0.457519
+    },
+    "speaker_switch_time": {
+      "count": 28,
+      "min": 0.0,
+      "max": 0.56,
+      "mean": 0.126071,
+      "median": 0.065,
+      "q25": 0.03
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.6657539492690228,
+        "dnsmos_sig": 2.246949020466582,
+        "dnsmos_bak": 2.357973862118667
+      },
+      "nisqa": {
+        "nisqa_mos": 1.468031,
+        "nisqa_noi": 2.920655,
+        "nisqa_dis": 3.823869,
+        "nisqa_col": 2.746139,
+        "nisqa_loud": 1.367662
+      },
+      "utmosv2": 2.015625,
+      "wada_snr": 15.801516760291111
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__20260512-4",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 0.510306,
+      "num_speakers": {
+        "min": 2,
+        "max": 6,
+        "range": "2-6"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.159336,
+      "max": 0.616616,
+      "mean": 0.372961
+    },
+    "speaker_switch_time": {
+      "count": 99,
+      "min": 0.0,
+      "max": 2.69,
+      "mean": 0.309293,
+      "median": 0.21,
+      "q25": 0.07
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.735810471183667,
+        "dnsmos_sig": 2.286644994057657,
+        "dnsmos_bak": 1.861798063463554
+      },
+      "nisqa": {
+        "nisqa_mos": 1.960276,
+        "nisqa_noi": 2.170691,
+        "nisqa_dis": 3.968686,
+        "nisqa_col": 2.947164,
+        "nisqa_loud": 2.556631
+      },
+      "utmosv2": 1.5849609375,
+      "wada_snr": 15.737301688678084
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "MTG_32086",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.321348,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.421984,
+      "max": 0.661143,
+      "mean": 0.531406
+    },
+    "speaker_switch_time": {
+      "count": 31,
+      "min": 0.0,
+      "max": 0.97,
+      "mean": 0.238387,
+      "median": 0.2,
+      "q25": 0.08
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3588850824416256,
+        "dnsmos_sig": 1.6313674989992595,
+        "dnsmos_bak": 1.5627587746190421
+      },
+      "nisqa": {
+        "nisqa_mos": 1.38183,
+        "nisqa_noi": 1.929734,
+        "nisqa_dis": 2.25363,
+        "nisqa_col": 2.121119,
+        "nisqa_loud": 2.635116
+      },
+      "utmosv2": 1.291015625,
+      "wada_snr": 15.949044144059194
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__20260512-5",
+    "num_speakers": 7,
+    "overlap": {
+      "ratio": 0.423432,
+      "num_speakers": {
+        "min": 2,
+        "max": 7,
+        "range": "2-7"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.285189,
+      "max": 0.633645,
+      "mean": 0.407664
+    },
+    "speaker_switch_time": {
+      "count": 73,
+      "min": 0.0,
+      "max": 2.51,
+      "mean": 0.453973,
+      "median": 0.35,
+      "q25": 0.09
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5228468780120958,
+        "dnsmos_sig": 1.9488285945795116,
+        "dnsmos_bak": 1.6045898143568094
+      },
+      "nisqa": {
+        "nisqa_mos": 2.027613,
+        "nisqa_noi": 2.157263,
+        "nisqa_dis": 4.013228,
+        "nisqa_col": 3.025864,
+        "nisqa_loud": 2.610574
+      },
+      "utmosv2": 1.5859375,
+      "wada_snr": 17.554903190086996
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "meet_0045",
+    "num_speakers": 6,
+    "overlap": {
+      "ratio": 0.315582,
+      "num_speakers": {
+        "min": 2,
+        "max": 6,
+        "range": "2-6"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.085749,
+      "max": 0.623603,
+      "mean": 0.396572
+    },
+    "speaker_switch_time": {
+      "count": 44,
+      "min": 0.0,
+      "max": 1.37,
+      "mean": 0.308182,
+      "median": 0.16,
+      "q25": 0.07
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.2338622757016817,
+        "dnsmos_sig": 2.82276492626319,
+        "dnsmos_bak": 2.783179269899018
+      },
+      "nisqa": {
+        "nisqa_mos": 1.817672,
+        "nisqa_noi": 1.992011,
+        "nisqa_dis": 3.698104,
+        "nisqa_col": 2.788681,
+        "nisqa_loud": 2.46188
+      },
+      "utmosv2": 2.51171875,
+      "wada_snr": 31.762503932649167
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "meet_0040",
+    "num_speakers": 7,
+    "overlap": {
+      "ratio": 0.288123,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.190124,
+      "max": 0.648607,
+      "mean": 0.386942
+    },
+    "speaker_switch_time": {
+      "count": 44,
+      "min": 0.0,
+      "max": 1.01,
+      "mean": 0.305932,
+      "median": 0.23,
+      "q25": 0.08
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.144305795610644,
+        "dnsmos_sig": 2.790669388776573,
+        "dnsmos_bak": 2.522261494308068
+      },
+      "nisqa": {
+        "nisqa_mos": 1.581188,
+        "nisqa_noi": 1.935645,
+        "nisqa_dis": 3.716311,
+        "nisqa_col": 2.800383,
+        "nisqa_loud": 2.201468
+      },
+      "utmosv2": 1.68359375,
+      "wada_snr": 59.148719280290834
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "Chinese__260407-8",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.724144,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.426002,
+      "max": 0.56251,
+      "mean": 0.49612
+    },
+    "speaker_switch_time": {
+      "count": 14,
+      "min": 0.0,
+      "max": 0.83,
+      "mean": 0.254286,
+      "median": 0.175,
+      "q25": 0.0425
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.6599766299879057,
+        "dnsmos_sig": 2.2700078798991092,
+        "dnsmos_bak": 2.2306009489512553
+      },
+      "nisqa": {
+        "nisqa_mos": 1.536208,
+        "nisqa_noi": 2.748111,
+        "nisqa_dis": 3.927879,
+        "nisqa_col": 2.805228,
+        "nisqa_loud": 1.357523
+      },
+      "utmosv2": 1.5126953125,
+      "wada_snr": 13.383285283912532
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32088",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.24869,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.384996,
+      "max": 0.665734,
+      "mean": 0.508819
+    },
+    "speaker_switch_time": {
+      "count": 18,
+      "min": 0.0,
+      "max": 0.67,
+      "mean": 0.205556,
+      "median": 0.1,
+      "q25": 0.08
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.2563666284925072,
+        "dnsmos_sig": 1.4406167035306099,
+        "dnsmos_bak": 1.4603656653529635
+      },
+      "nisqa": {
+        "nisqa_mos": 1.653237,
+        "nisqa_noi": 1.996111,
+        "nisqa_dis": 3.208754,
+        "nisqa_col": 2.332875,
+        "nisqa_loud": 2.472517
+      },
+      "utmosv2": 1.63671875,
+      "wada_snr": 14.073817918882662
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "000102_part014",
+    "num_speakers": 14,
+    "overlap": {
+      "ratio": 0.009068,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": -0.000152,
+      "max": 0.676018,
+      "mean": 0.285815
+    },
+    "speaker_switch_time": {
+      "count": 50,
+      "min": 0.002,
+      "max": 16.678,
+      "mean": 1.20076,
+      "median": 0.408,
+      "q25": 0.09825
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.905545345400098,
+        "dnsmos_sig": 2.460899845683009,
+        "dnsmos_bak": 2.1272712160893392
+      },
+      "nisqa": {
+        "nisqa_mos": 2.05411,
+        "nisqa_noi": 1.960639,
+        "nisqa_dis": 3.412529,
+        "nisqa_col": 2.509364,
+        "nisqa_loud": 2.576418
+      },
+      "utmosv2": 1.6298828125,
+      "wada_snr": 15.540270351535135
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "Chinese__260417-4",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.459976,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.264438,
+      "max": 0.688807,
+      "mean": 0.422849
+    },
+    "speaker_switch_time": {
+      "count": 27,
+      "min": 0.0,
+      "max": 1.58,
+      "mean": 0.361111,
+      "median": 0.23,
+      "q25": 0.085
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.2682138074047222,
+        "dnsmos_sig": 1.5377360560845457,
+        "dnsmos_bak": 1.3507207774578276
+      },
+      "nisqa": {
+        "nisqa_mos": 1.798635,
+        "nisqa_noi": 1.97269,
+        "nisqa_dis": 3.921975,
+        "nisqa_col": 2.637262,
+        "nisqa_loud": 2.198512
+      },
+      "utmosv2": 1.6513671875,
+      "wada_snr": 19.354478679919037
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32081",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.276637,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.413768,
+      "max": 0.678797,
+      "mean": 0.518204
+    },
+    "speaker_switch_time": {
+      "count": 29,
+      "min": 0.04,
+      "max": 1.37,
+      "mean": 0.373448,
+      "median": 0.26,
+      "q25": 0.1
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3614506733333531,
+        "dnsmos_sig": 1.6241980317665168,
+        "dnsmos_bak": 1.5991990984175406
+      },
+      "nisqa": {
+        "nisqa_mos": 1.811621,
+        "nisqa_noi": 1.93251,
+        "nisqa_dis": 3.082141,
+        "nisqa_col": 2.567191,
+        "nisqa_loud": 2.861921
+      },
+      "utmosv2": 1.619140625,
+      "wada_snr": 14.903214583970932
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__20260511下午-2",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.598574,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.191924,
+      "max": 0.566119,
+      "mean": 0.340481
+    },
+    "speaker_switch_time": {
+      "count": 47,
+      "min": 0.01,
+      "max": 2.02,
+      "mean": 0.348298,
+      "median": 0.2,
+      "q25": 0.115
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.7781399309162278,
+        "dnsmos_sig": 2.2739311889453493,
+        "dnsmos_bak": 1.9613822363584026
+      },
+      "nisqa": {
+        "nisqa_mos": 2.188904,
+        "nisqa_noi": 2.322317,
+        "nisqa_dis": 3.862785,
+        "nisqa_col": 2.880176,
+        "nisqa_loud": 2.475533
+      },
+      "utmosv2": 2.14453125,
+      "wada_snr": 10.11817622200887
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "English__20260507-6",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.249356,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.502207,
+      "max": 0.705574,
+      "mean": 0.614953
+    },
+    "speaker_switch_time": {
+      "count": 136,
+      "min": 0.0,
+      "max": 4.32,
+      "mean": 0.513088,
+      "median": 0.27,
+      "q25": 0.11
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3125275632376767,
+        "dnsmos_sig": 1.5843439053873722,
+        "dnsmos_bak": 1.390975060268535
+      },
+      "nisqa": {
+        "nisqa_mos": 2.354563,
+        "nisqa_noi": 1.948991,
+        "nisqa_dis": 4.228897,
+        "nisqa_col": 3.485772,
+        "nisqa_loud": 2.950553
+      },
+      "utmosv2": 2.591796875,
+      "wada_snr": 13.996172101020221
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "EN2002d",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.307433,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.314106,
+      "max": 0.601213,
+      "mean": 0.4214
+    },
+    "speaker_switch_time": {
+      "count": 122,
+      "min": 0.008,
+      "max": 11.925,
+      "mean": 1.170344,
+      "median": 0.552,
+      "q25": 0.2355
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4793133101003986,
+        "dnsmos_sig": 1.830238480980863,
+        "dnsmos_bak": 1.984256294543508
+      },
+      "nisqa": {
+        "nisqa_mos": 1.734105,
+        "nisqa_noi": 2.532748,
+        "nisqa_dis": 3.715122,
+        "nisqa_col": 2.656528,
+        "nisqa_loud": 1.748884
+      },
+      "utmosv2": 2.341796875,
+      "wada_snr": 18.67506266798473
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__260407-7",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.604922,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.40291,
+      "max": 0.522156,
+      "mean": 0.472101
+    },
+    "speaker_switch_time": {
+      "count": 41,
+      "min": 0.0,
+      "max": 0.65,
+      "mean": 0.157073,
+      "median": 0.12,
+      "q25": 0.04
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.709111566665571,
+        "dnsmos_sig": 2.2780380980388406,
+        "dnsmos_bak": 2.0509745264995383
+      },
+      "nisqa": {
+        "nisqa_mos": 1.809745,
+        "nisqa_noi": 2.647652,
+        "nisqa_dis": 3.907514,
+        "nisqa_col": 2.670232,
+        "nisqa_loud": 1.64876
+      },
+      "utmosv2": 1.3388671875,
+      "wada_snr": 12.062286160541875
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "English__20260423-1",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.214722,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.439135,
+      "max": 0.76901,
+      "mean": 0.617052
+    },
+    "speaker_switch_time": {
+      "count": 167,
+      "min": 0.0,
+      "max": 1.93,
+      "mean": 0.352934,
+      "median": 0.25,
+      "q25": 0.105
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.1769861376233661,
+        "dnsmos_sig": 1.32592655798066,
+        "dnsmos_bak": 1.2177851441253615
+      },
+      "nisqa": {
+        "nisqa_mos": 2.127891,
+        "nisqa_noi": 1.765816,
+        "nisqa_dis": 4.186943,
+        "nisqa_col": 3.243924,
+        "nisqa_loud": 2.571805
+      },
+      "utmosv2": 2.419921875,
+      "wada_snr": 9.807435063309487
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "000046_part003",
+    "num_speakers": 9,
+    "overlap": {
+      "ratio": 9.2e-05,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.080732,
+      "max": 0.818589,
+      "mean": 0.405969
+    },
+    "speaker_switch_time": {
+      "count": 32,
+      "min": 0.023,
+      "max": 65.099,
+      "mean": 7.616813,
+      "median": 1.703,
+      "q25": 0.321
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.1285764656498924,
+        "dnsmos_sig": 1.2230052551440753,
+        "dnsmos_bak": 1.1831954321834917
+      },
+      "nisqa": {
+        "nisqa_mos": 1.130225,
+        "nisqa_noi": 1.387821,
+        "nisqa_dis": 2.628222,
+        "nisqa_col": 1.971575,
+        "nisqa_loud": 2.034257
+      },
+      "utmosv2": 2.095703125,
+      "wada_snr": 11.828093512176597
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32089",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.164526,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.430166,
+      "max": 0.681005,
+      "mean": 0.535964
+    },
+    "speaker_switch_time": {
+      "count": 20,
+      "min": 0.0,
+      "max": 2.01,
+      "mean": 0.505,
+      "median": 0.25,
+      "q25": 0.0875
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3241649110601872,
+        "dnsmos_sig": 1.5694653468660336,
+        "dnsmos_bak": 1.6356343144515526
+      },
+      "nisqa": {
+        "nisqa_mos": 1.840833,
+        "nisqa_noi": 2.170513,
+        "nisqa_dis": 3.337117,
+        "nisqa_col": 2.336266,
+        "nisqa_loud": 2.393429
+      },
+      "utmosv2": 1.255859375,
+      "wada_snr": 19.06458214087658
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O2",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "part004_e12074b4",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.00857,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.569064,
+      "max": 0.909934,
+      "mean": 0.723917
+    },
+    "speaker_switch_time": {
+      "count": 14,
+      "min": 0.001,
+      "max": 0.22,
+      "mean": 0.096143,
+      "median": 0.052,
+      "q25": 0.00775
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 3.032996673903993,
+        "dnsmos_sig": 3.5804108701126554,
+        "dnsmos_bak": 3.5241961903563546
+      },
+      "nisqa": {
+        "nisqa_mos": 4.027878,
+        "nisqa_noi": 4.066627,
+        "nisqa_dis": 4.170677,
+        "nisqa_col": 3.751175,
+        "nisqa_loud": 4.117414
+      },
+      "utmosv2": 2.009765625,
+      "wada_snr": 25.7283721888764
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N0"
+  },
+  {
+    "key": "R8005_M8009",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.636362,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.111983,
+      "max": 0.412872,
+      "mean": 0.278293
+    },
+    "speaker_switch_time": {
+      "count": 44,
+      "min": 0.01,
+      "max": 1.59,
+      "mean": 0.409545,
+      "median": 0.235,
+      "q25": 0.1275
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4882347493660386,
+        "dnsmos_sig": 2.0001861737344764,
+        "dnsmos_bak": 1.5377571943331354
+      },
+      "nisqa": {
+        "nisqa_mos": 1.703633,
+        "nisqa_noi": 1.72472,
+        "nisqa_dis": 3.54691,
+        "nisqa_col": 2.719428,
+        "nisqa_loud": 2.479423
+      },
+      "utmosv2": 1.0576171875,
+      "wada_snr": 8.825032710979974
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "R8004_M8006",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.588991,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.22574,
+      "max": 0.465532,
+      "mean": 0.329402
+    },
+    "speaker_switch_time": {
+      "count": 60,
+      "min": 0.0,
+      "max": 1.16,
+      "mean": 0.356833,
+      "median": 0.31,
+      "q25": 0.1475
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5415187728435624,
+        "dnsmos_sig": 2.058130981953034,
+        "dnsmos_bak": 1.6174816227694557
+      },
+      "nisqa": {
+        "nisqa_mos": 1.586073,
+        "nisqa_noi": 1.769471,
+        "nisqa_dis": 3.387629,
+        "nisqa_col": 2.422847,
+        "nisqa_loud": 2.31261
+      },
+      "utmosv2": 1.6806640625,
+      "wada_snr": 13.77034290635838
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "R8005_M8008",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.24536,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.145723,
+      "max": 0.356759,
+      "mean": 0.2808
+    },
+    "speaker_switch_time": {
+      "count": 151,
+      "min": 0.0,
+      "max": 1.33,
+      "mean": 0.358477,
+      "median": 0.3,
+      "q25": 0.1
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.514750129565967,
+        "dnsmos_sig": 1.9576099376364051,
+        "dnsmos_bak": 1.68201422318571
+      },
+      "nisqa": {
+        "nisqa_mos": 1.737095,
+        "nisqa_noi": 2.040844,
+        "nisqa_dis": 3.604398,
+        "nisqa_col": 2.382953,
+        "nisqa_loud": 2.292609
+      },
+      "utmosv2": 1.5341796875,
+      "wada_snr": 0.40974773899999994
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "MTG_32046",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.041764,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.462885,
+      "max": 0.72994,
+      "mean": 0.59184
+    },
+    "speaker_switch_time": {
+      "count": 14,
+      "min": 0.06,
+      "max": 2.54,
+      "mean": 0.676429,
+      "median": 0.43,
+      "q25": 0.115
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.6281817730621466,
+        "dnsmos_sig": 2.0369095976550935,
+        "dnsmos_bak": 2.2078233756028363
+      },
+      "nisqa": {
+        "nisqa_mos": 1.870012,
+        "nisqa_noi": 2.219836,
+        "nisqa_dis": 3.472568,
+        "nisqa_col": 2.126588,
+        "nisqa_loud": 2.373264
+      },
+      "utmosv2": 1.185546875,
+      "wada_snr": 16.380648551104528
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "English__20260418-4",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.221199,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.457892,
+      "max": 0.694438,
+      "mean": 0.595931
+    },
+    "speaker_switch_time": {
+      "count": 62,
+      "min": 0.0,
+      "max": 2.6,
+      "mean": 0.373548,
+      "median": 0.185,
+      "q25": 0.09
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.2793882112241297,
+        "dnsmos_sig": 1.5581990529013836,
+        "dnsmos_bak": 1.4412303551834786
+      },
+      "nisqa": {
+        "nisqa_mos": 2.074963,
+        "nisqa_noi": 1.912406,
+        "nisqa_dis": 3.986106,
+        "nisqa_col": 2.875692,
+        "nisqa_loud": 2.484096
+      },
+      "utmosv2": 2.20703125,
+      "wada_snr": 16.250654893540336
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "IS1009c",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.05517,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.549662,
+      "max": 0.665979,
+      "mean": 0.59645
+    },
+    "speaker_switch_time": {
+      "count": 70,
+      "min": 0.0,
+      "max": 6.848,
+      "mean": 1.121786,
+      "median": 0.6275,
+      "q25": 0.23575
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.300873362253736,
+        "dnsmos_sig": 2.999996837944052,
+        "dnsmos_bak": 2.7062009759760137
+      },
+      "nisqa": {
+        "nisqa_mos": 2.07497,
+        "nisqa_noi": 1.836961,
+        "nisqa_dis": 3.463751,
+        "nisqa_col": 2.553942,
+        "nisqa_loud": 2.410705
+      },
+      "utmosv2": 1.7509765625,
+      "wada_snr": 12.707554735350765
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "000040_part015",
+    "num_speakers": 9,
+    "overlap": {
+      "ratio": 0.000649,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.036438,
+      "max": 0.733695,
+      "mean": 0.344695
+    },
+    "speaker_switch_time": {
+      "count": 17,
+      "min": 0.18,
+      "max": 35.892,
+      "mean": 7.108882,
+      "median": 1.33,
+      "q25": 0.472
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.1295066196195176,
+        "dnsmos_sig": 1.2745321772075027,
+        "dnsmos_bak": 1.1788729002189495
+      },
+      "nisqa": {
+        "nisqa_mos": 0.856477,
+        "nisqa_noi": 1.303853,
+        "nisqa_dis": 2.628699,
+        "nisqa_col": 1.598884,
+        "nisqa_loud": 1.52284
+      },
+      "utmosv2": 2.28125,
+      "wada_snr": 22.137274299696642
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__260407-2",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.538261,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.454696,
+      "max": 0.552732,
+      "mean": 0.517953
+    },
+    "speaker_switch_time": {
+      "count": 36,
+      "min": 0.01,
+      "max": 7.54,
+      "mean": 0.755556,
+      "median": 0.285,
+      "q25": 0.09
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.6027686370734646,
+        "dnsmos_sig": 2.1491547923796492,
+        "dnsmos_bak": 2.151950516356514
+      },
+      "nisqa": {
+        "nisqa_mos": 1.564161,
+        "nisqa_noi": 2.807939,
+        "nisqa_dis": 3.856224,
+        "nisqa_col": 2.761315,
+        "nisqa_loud": 1.47608
+      },
+      "utmosv2": 1.9423828125,
+      "wada_snr": 14.624531944276924
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "eval1-013-DX01C01",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.141466,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.492309,
+      "max": 0.492309,
+      "mean": 0.492309
+    },
+    "speaker_switch_time": {
+      "count": 43,
+      "min": 0.0,
+      "max": 1.474,
+      "mean": 0.404093,
+      "median": 0.31,
+      "q25": 0.075
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3617035507668123,
+        "dnsmos_sig": 1.634325979949679,
+        "dnsmos_bak": 1.4659808442877467
+      },
+      "nisqa": {
+        "nisqa_mos": 1.221007,
+        "nisqa_noi": 1.848453,
+        "nisqa_dis": 3.308694,
+        "nisqa_col": 2.020341,
+        "nisqa_loud": 1.610351
+      },
+      "utmosv2": 2.35546875,
+      "wada_snr": 6.38456405911594
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O2",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__260411-3",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.64958,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.387625,
+      "max": 0.482715,
+      "mean": 0.440965
+    },
+    "speaker_switch_time": {
+      "count": 7,
+      "min": 0.01,
+      "max": 0.3,
+      "mean": 0.112857,
+      "median": 0.09,
+      "q25": 0.035
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.203390782204659,
+        "dnsmos_sig": 1.4064942853095481,
+        "dnsmos_bak": 1.3153628939483477
+      },
+      "nisqa": {
+        "nisqa_mos": 2.316466,
+        "nisqa_noi": 2.264214,
+        "nisqa_dis": 3.948035,
+        "nisqa_col": 2.995762,
+        "nisqa_loud": 2.672619
+      },
+      "utmosv2": 1.0283203125,
+      "wada_snr": 12.303810819571975
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O4",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "eval1-017-DX01C01",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.03394,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.726424,
+      "max": 0.726424,
+      "mean": 0.726424
+    },
+    "speaker_switch_time": {
+      "count": 52,
+      "min": 0.01,
+      "max": 3.31,
+      "mean": 0.8795,
+      "median": 0.64,
+      "q25": 0.265
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.3489506276804333,
+        "dnsmos_sig": 1.815315653325593,
+        "dnsmos_bak": 1.679066682796608
+      },
+      "nisqa": {
+        "nisqa_mos": 1.477205,
+        "nisqa_noi": 2.174169,
+        "nisqa_dis": 3.576161,
+        "nisqa_col": 2.326588,
+        "nisqa_loud": 1.652814
+      },
+      "utmosv2": 2.8203125,
+      "wada_snr": 7.451866527710759
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "000052_part015",
+    "num_speakers": 9,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.195066,
+      "max": 0.790611,
+      "mean": 0.428847
+    },
+    "speaker_switch_time": {
+      "count": 18,
+      "min": 0.086,
+      "max": 49.074,
+      "mean": 8.538667,
+      "median": 1.963,
+      "q25": 0.48575
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.0961074587274837,
+        "dnsmos_sig": 1.1794998603387805,
+        "dnsmos_bak": 1.1335204244254744
+      },
+      "nisqa": {
+        "nisqa_mos": 0.853944,
+        "nisqa_noi": 1.225588,
+        "nisqa_dis": 2.222867,
+        "nisqa_col": 1.661906,
+        "nisqa_loud": 1.926623
+      },
+      "utmosv2": 2.380859375,
+      "wada_snr": 5.352145563022608
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__20260511下午-3",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.474858,
+      "num_speakers": {
+        "min": 2,
+        "max": 5,
+        "range": "2-5"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.242246,
+      "max": 0.408268,
+      "mean": 0.347685
+    },
+    "speaker_switch_time": {
+      "count": 59,
+      "min": 0.0,
+      "max": 4.33,
+      "mean": 0.644407,
+      "median": 0.35,
+      "q25": 0.105
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.672885471636244,
+        "dnsmos_sig": 2.1008181018212118,
+        "dnsmos_bak": 1.8066369622478402
+      },
+      "nisqa": {
+        "nisqa_mos": 2.026664,
+        "nisqa_noi": 2.190548,
+        "nisqa_dis": 3.929676,
+        "nisqa_col": 2.930463,
+        "nisqa_loud": 2.485424
+      },
+      "utmosv2": 1.6650390625,
+      "wada_snr": 8.285498776096409
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O4",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "R8004_M8005",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.278824,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.186984,
+      "max": 0.474264,
+      "mean": 0.356802
+    },
+    "speaker_switch_time": {
+      "count": 113,
+      "min": 0.0,
+      "max": 2.27,
+      "mean": 0.390708,
+      "median": 0.32,
+      "q25": 0.14
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4725813615619512,
+        "dnsmos_sig": 1.8625062559266397,
+        "dnsmos_bak": 1.6151792450813796
+      },
+      "nisqa": {
+        "nisqa_mos": 1.601264,
+        "nisqa_noi": 1.736744,
+        "nisqa_dis": 3.407245,
+        "nisqa_col": 2.466186,
+        "nisqa_loud": 2.486699
+      },
+      "utmosv2": 0.81103515625,
+      "wada_snr": 2.123767308663601
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "part019_ceba9ecb",
+    "num_speakers": 9,
+    "overlap": {
+      "ratio": 3.1e-05,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.011597,
+      "max": 0.754624,
+      "mean": 0.364149
+    },
+    "speaker_switch_time": {
+      "count": 19,
+      "min": 0.0,
+      "max": 46.533,
+      "mean": 10.148632,
+      "median": 3.48,
+      "q25": 1.914
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.1514820756995452,
+        "dnsmos_sig": 1.2566248229636112,
+        "dnsmos_bak": 1.1845479522091011
+      },
+      "nisqa": {
+        "nisqa_mos": 1.1222,
+        "nisqa_noi": 1.455316,
+        "nisqa_dis": 2.3203,
+        "nisqa_col": 1.704513,
+        "nisqa_loud": 2.092104
+      },
+      "utmosv2": 2.0078125,
+      "wada_snr": 9.644193403659354
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "part007_1ef423a7",
+    "num_speakers": 11,
+    "overlap": {
+      "ratio": 0.000677,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": -0.165537,
+      "max": 0.610112,
+      "mean": 0.161543
+    },
+    "speaker_switch_time": {
+      "count": 51,
+      "min": 0.011,
+      "max": 30.529,
+      "mean": 2.321686,
+      "median": 0.838,
+      "q25": 0.1965
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4599834242444938,
+        "dnsmos_sig": 1.806917218500801,
+        "dnsmos_bak": 1.533523470756915
+      },
+      "nisqa": {
+        "nisqa_mos": 1.507531,
+        "nisqa_noi": 1.618336,
+        "nisqa_dis": 2.749856,
+        "nisqa_col": 2.182799,
+        "nisqa_loud": 2.510605
+      },
+      "utmosv2": 2.583984375,
+      "wada_snr": 16.89419874689684
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O1",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "part012_ceba9ecb",
+    "num_speakers": 10,
+    "overlap": {
+      "ratio": 0.002031,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.04275,
+      "max": 0.675281,
+      "mean": 0.271779
+    },
+    "speaker_switch_time": {
+      "count": 58,
+      "min": 0.0,
+      "max": 33.629,
+      "mean": 2.726845,
+      "median": 0.9365,
+      "q25": 0.50225
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.567939920733849,
+        "dnsmos_sig": 1.8521618765089993,
+        "dnsmos_bak": 1.7171184889771958
+      },
+      "nisqa": {
+        "nisqa_mos": 1.632074,
+        "nisqa_noi": 1.804522,
+        "nisqa_dis": 3.004325,
+        "nisqa_col": 2.240383,
+        "nisqa_loud": 2.334655
+      },
+      "utmosv2": 2.158203125,
+      "wada_snr": 23.99147626470151
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "part005_ad51a3ea",
+    "num_speakers": 9,
+    "overlap": {
+      "ratio": 0.011695,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": -0.123361,
+      "max": 0.3537,
+      "mean": 0.088523
+    },
+    "speaker_switch_time": {
+      "count": 38,
+      "min": 0.0,
+      "max": 3.056,
+      "mean": 0.331947,
+      "median": 0.146,
+      "q25": 0.0565
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.939732682662147,
+        "dnsmos_sig": 3.6191390343669845,
+        "dnsmos_bak": 3.2971311493055344
+      },
+      "nisqa": {
+        "nisqa_mos": 3.10441,
+        "nisqa_noi": 2.532739,
+        "nisqa_dis": 3.952468,
+        "nisqa_col": 3.496768,
+        "nisqa_loud": 3.555722
+      },
+      "utmosv2": 2.603515625,
+      "wada_snr": 26.66889301346238
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O1",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N0"
+  },
+  {
+    "key": "R8008_M8015",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.116036,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.294079,
+      "max": 0.541496,
+      "mean": 0.389896
+    },
+    "speaker_switch_time": {
+      "count": 116,
+      "min": 0.01,
+      "max": 4.69,
+      "mean": 0.77,
+      "median": 0.67,
+      "q25": 0.2175
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.2427132084253045,
+        "dnsmos_sig": 1.8476336366351274,
+        "dnsmos_bak": 1.8028509434099955
+      },
+      "nisqa": {
+        "nisqa_mos": 1.166059,
+        "nisqa_noi": 2.02223,
+        "nisqa_dis": 3.287062,
+        "nisqa_col": 1.879993,
+        "nisqa_loud": 1.492235
+      },
+      "utmosv2": 2.1171875,
+      "wada_snr": 0.4097477389999997
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O2",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "R8006_M8012",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.282568,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.271784,
+      "max": 0.428437,
+      "mean": 0.362994
+    },
+    "speaker_switch_time": {
+      "count": 107,
+      "min": 0.01,
+      "max": 2.25,
+      "mean": 0.418692,
+      "median": 0.3,
+      "q25": 0.17
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.2838616793701352,
+        "dnsmos_sig": 1.5386851125024752,
+        "dnsmos_bak": 1.371964792103673
+      },
+      "nisqa": {
+        "nisqa_mos": 1.48611,
+        "nisqa_noi": 1.966866,
+        "nisqa_dis": 3.714291,
+        "nisqa_col": 2.290875,
+        "nisqa_loud": 1.957896
+      },
+      "utmosv2": 1.2578125,
+      "wada_snr": 0.4097477389999997
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "ES2014d",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.115678,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.214529,
+      "max": 0.550493,
+      "mean": 0.379493
+    },
+    "speaker_switch_time": {
+      "count": 192,
+      "min": 0.0,
+      "max": 26.852,
+      "mean": 1.426208,
+      "median": 0.6635,
+      "q25": 0.2895
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5435637603549326,
+        "dnsmos_sig": 2.0696735771507,
+        "dnsmos_bak": 2.4723966017961168
+      },
+      "nisqa": {
+        "nisqa_mos": 1.495855,
+        "nisqa_noi": 2.384513,
+        "nisqa_dis": 3.473189,
+        "nisqa_col": 2.366645,
+        "nisqa_loud": 1.586621
+      },
+      "utmosv2": 2.107421875,
+      "wada_snr": 10.97210139942068
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O2",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "000093_part008",
+    "num_speakers": 12,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.052362,
+      "max": 0.860939,
+      "mean": 0.380243
+    },
+    "speaker_switch_time": {
+      "count": 40,
+      "min": 0.015,
+      "max": 16.74,
+      "mean": 2.810975,
+      "median": 1.3965,
+      "q25": 0.513
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.7468688589266241,
+        "dnsmos_sig": 2.2186478491005888,
+        "dnsmos_bak": 2.160328289919892
+      },
+      "nisqa": {
+        "nisqa_mos": 1.747424,
+        "nisqa_noi": 1.851421,
+        "nisqa_dis": 2.901766,
+        "nisqa_col": 2.39271,
+        "nisqa_loud": 2.671996
+      },
+      "utmosv2": 1.564453125,
+      "wada_snr": 35.54939067650581
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__20260512-3",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.26249,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.370938,
+      "max": 0.613592,
+      "mean": 0.456524
+    },
+    "speaker_switch_time": {
+      "count": 72,
+      "min": 0.01,
+      "max": 1.32,
+      "mean": 0.331944,
+      "median": 0.215,
+      "q25": 0.11
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5056599069984815,
+        "dnsmos_sig": 1.9569084453178807,
+        "dnsmos_bak": 1.6097010000659753
+      },
+      "nisqa": {
+        "nisqa_mos": 2.032835,
+        "nisqa_noi": 1.770054,
+        "nisqa_dis": 3.953343,
+        "nisqa_col": 3.177172,
+        "nisqa_loud": 2.80595
+      },
+      "utmosv2": 1.759765625,
+      "wada_snr": 14.010974191037512
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "000056_part012",
+    "num_speakers": 5,
+    "overlap": {
+      "ratio": 0.006008,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.082416,
+      "max": 0.659744,
+      "mean": 0.375189
+    },
+    "speaker_switch_time": {
+      "count": 28,
+      "min": 0.024,
+      "max": 43.555,
+      "mean": 5.56775,
+      "median": 2.391,
+      "q25": 0.38775
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5498237501700085,
+        "dnsmos_sig": 1.8677257233623086,
+        "dnsmos_bak": 1.8424158439677054
+      },
+      "nisqa": {
+        "nisqa_mos": 1.616347,
+        "nisqa_noi": 2.069729,
+        "nisqa_dis": 3.424364,
+        "nisqa_col": 2.319484,
+        "nisqa_loud": 1.8064
+      },
+      "utmosv2": 2.55859375,
+      "wada_snr": 18.090860920696077
+    },
+    "speaker number": "P2",
+    "overlap ratio": "O1",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Chinese__20260513上午-5",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.292312,
+      "num_speakers": {
+        "min": 2,
+        "max": 3,
+        "range": "2-3"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.345946,
+      "max": 0.542305,
+      "mean": 0.430565
+    },
+    "speaker_switch_time": {
+      "count": 37,
+      "min": 0.0,
+      "max": 3.61,
+      "mean": 0.33,
+      "median": 0.18,
+      "q25": 0.08
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4417659762763857,
+        "dnsmos_sig": 1.8427260701471768,
+        "dnsmos_bak": 1.5113458752915214
+      },
+      "nisqa": {
+        "nisqa_mos": 2.259858,
+        "nisqa_noi": 2.134854,
+        "nisqa_dis": 4.168769,
+        "nisqa_col": 3.260375,
+        "nisqa_loud": 2.883988
+      },
+      "utmosv2": 2.630859375,
+      "wada_snr": 12.407714911531166
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "R8002_M8002",
+    "num_speakers": 4,
+    "overlap": {
+      "ratio": 0.232029,
+      "num_speakers": {
+        "min": 2,
+        "max": 4,
+        "range": "2-4"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.16969,
+      "max": 0.40849,
+      "mean": 0.240083
+    },
+    "speaker_switch_time": {
+      "count": 181,
+      "min": 0.0,
+      "max": 1.74,
+      "mean": 0.431105,
+      "median": 0.29,
+      "q25": 0.14
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.9352521995170509,
+        "dnsmos_sig": 2.530154636313075,
+        "dnsmos_bak": 2.2042167263463472
+      },
+      "nisqa": {
+        "nisqa_mos": 2.136607,
+        "nisqa_noi": 2.298822,
+        "nisqa_dis": 3.54674,
+        "nisqa_col": 2.672244,
+        "nisqa_loud": 2.715523
+      },
+      "utmosv2": 1.2158203125,
+      "wada_snr": 0.4097477389999997
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O3",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "CTS-CN-F2F-2019-11-04-387",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.769313,
+      "max": 0.769313,
+      "mean": 0.769313
+    },
+    "speaker_switch_time": {
+      "count": 305,
+      "min": 0.0,
+      "max": 4.608,
+      "mean": 0.363439,
+      "median": 0.0,
+      "q25": 0.0
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.6311959076381597,
+        "dnsmos_sig": 3.405791197535959,
+        "dnsmos_bak": 3.0136114648206336
+      },
+      "nisqa": {
+        "nisqa_mos": 2.705781,
+        "nisqa_noi": 2.334937,
+        "nisqa_dis": 3.824856,
+        "nisqa_col": 3.181177,
+        "nisqa_loud": 2.988049
+      },
+      "utmosv2": 2.296875,
+      "wada_snr": 26.01474238271593
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N1"
+  },
+  {
+    "key": "CTS-CN-F2F-2019-11-11-193",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.340715,
+      "max": 0.340715,
+      "mean": 0.340715
+    },
+    "speaker_switch_time": {
+      "count": 57,
+      "min": 0.0,
+      "max": 5.052,
+      "mean": 0.898965,
+      "median": 0.378,
+      "q25": 0.058
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5525356753002786,
+        "dnsmos_sig": 2.024463664575433,
+        "dnsmos_bak": 1.676587416618098
+      },
+      "nisqa": {
+        "nisqa_mos": 1.361231,
+        "nisqa_noi": 1.820384,
+        "nisqa_dis": 3.309457,
+        "nisqa_col": 2.082718,
+        "nisqa_loud": 1.625013
+      },
+      "utmosv2": 2.671875,
+      "wada_snr": 12.104105543910254
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "CTS-CN-F2F-2019-11-15-123",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.889641,
+      "max": 0.889641,
+      "mean": 0.889641
+    },
+    "speaker_switch_time": {
+      "count": 235,
+      "min": 0.0,
+      "max": 4.399,
+      "mean": 0.479574,
+      "median": 0.32,
+      "q25": 0.0345
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.767933180319425,
+        "dnsmos_sig": 3.4979480961476592,
+        "dnsmos_bak": 3.173983791035199
+      },
+      "nisqa": {
+        "nisqa_mos": 3.051025,
+        "nisqa_noi": 2.716862,
+        "nisqa_dis": 3.970776,
+        "nisqa_col": 3.342461,
+        "nisqa_loud": 3.65673
+      },
+      "utmosv2": 1.91015625,
+      "wada_snr": 33.77246642987712
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N1"
+  },
+  {
+    "key": "eval1-018-DX01C01",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.140887,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.501326,
+      "max": 0.501326,
+      "mean": 0.501326
+    },
+    "speaker_switch_time": {
+      "count": 68,
+      "min": 0.0,
+      "max": 10.104,
+      "mean": 0.980735,
+      "median": 0.365,
+      "q25": 0.15
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5619198854162017,
+        "dnsmos_sig": 2.1060590988275942,
+        "dnsmos_bak": 2.103946975311524
+      },
+      "nisqa": {
+        "nisqa_mos": 1.242475,
+        "nisqa_noi": 1.952144,
+        "nisqa_dis": 3.256308,
+        "nisqa_col": 2.141081,
+        "nisqa_loud": 1.47129
+      },
+      "utmosv2": 2.0859375,
+      "wada_snr": 29.686825797466312
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O2",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Japanese__0435_001_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.576315,
+      "max": 0.576315,
+      "mean": 0.576315
+    },
+    "speaker_switch_time": {
+      "count": 74,
+      "min": 0.0,
+      "max": 9.363675,
+      "mean": 0.794199,
+      "median": 0.301138,
+      "q25": 0.0
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.234075123559242,
+        "dnsmos_sig": 2.888069315314367,
+        "dnsmos_bak": 2.9854556382350856
+      },
+      "nisqa": {
+        "nisqa_mos": 2.004611,
+        "nisqa_noi": 2.334362,
+        "nisqa_dis": 3.118836,
+        "nisqa_col": 2.43812,
+        "nisqa_loud": 2.47077
+      },
+      "utmosv2": 1.783203125,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "part007_46ed864a",
+    "num_speakers": 10,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": -0.206638,
+      "max": 0.696247,
+      "mean": 0.242637
+    },
+    "speaker_switch_time": {
+      "count": 14,
+      "min": 0.09,
+      "max": 3.238,
+      "mean": 1.039357,
+      "median": 0.875,
+      "q25": 0.6535
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 3.262689047138716,
+        "dnsmos_sig": 3.6350890765483834,
+        "dnsmos_bak": 3.867333693360954
+      },
+      "nisqa": {
+        "nisqa_mos": 3.57117,
+        "nisqa_noi": 3.091117,
+        "nisqa_dis": 4.309003,
+        "nisqa_col": 3.864752,
+        "nisqa_loud": 3.63482
+      },
+      "utmosv2": 2.3671875,
+      "wada_snr": 53.66741346104975
+    },
+    "speaker number": "P3",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N0"
+  },
+  {
+    "key": "Portuguese__2187_003_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.803806,
+      "max": 0.803806,
+      "mean": 0.803806
+    },
+    "speaker_switch_time": {
+      "count": 202,
+      "min": 0.0,
+      "max": 4.780955,
+      "mean": 0.172416,
+      "median": 0.030993,
+      "q25": 0.019052
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.344083638264259,
+        "dnsmos_sig": 2.8769673740378594,
+        "dnsmos_bak": 3.237050804186707
+      },
+      "nisqa": {
+        "nisqa_mos": 2.143434,
+        "nisqa_noi": 3.373384,
+        "nisqa_dis": 2.867337,
+        "nisqa_col": 2.43959,
+        "nisqa_loud": 2.728377
+      },
+      "utmosv2": 1.712890625,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "eval1-001-DX01C01",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.132846,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.373405,
+      "max": 0.373405,
+      "mean": 0.373405
+    },
+    "speaker_switch_time": {
+      "count": 39,
+      "min": 0.0,
+      "max": 7.55,
+      "mean": 0.748769,
+      "median": 0.29,
+      "q25": 0.085
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.7284751100021276,
+        "dnsmos_sig": 2.239004213933603,
+        "dnsmos_bak": 1.9452250165849179
+      },
+      "nisqa": {
+        "nisqa_mos": 0.904062,
+        "nisqa_noi": 1.619742,
+        "nisqa_dis": 2.778223,
+        "nisqa_col": 1.728817,
+        "nisqa_loud": 1.656072
+      },
+      "utmosv2": 2.830078125,
+      "wada_snr": 5.151530172119724
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O2",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Thai__0274_006_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.723057,
+      "max": 0.723057,
+      "mean": 0.723057
+    },
+    "speaker_switch_time": {
+      "count": 208,
+      "min": 0.004593,
+      "max": 5.783501,
+      "mean": 0.286906,
+      "median": 0.052383,
+      "q25": 0.019978
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.4486482564799994,
+        "dnsmos_sig": 3.07437370683427,
+        "dnsmos_bak": 3.2042132143725883
+      },
+      "nisqa": {
+        "nisqa_mos": 2.203749,
+        "nisqa_noi": 2.833572,
+        "nisqa_dis": 3.495749,
+        "nisqa_col": 2.66941,
+        "nisqa_loud": 2.39379
+      },
+      "utmosv2": 1.5048828125,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "1767604747_yZ95W3sEa9_seg91_92_93_active",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.001922,
+      "max": 0.001922,
+      "mean": 0.001922
+    },
+    "speaker_switch_time": {
+      "count": 16,
+      "min": 0.392444,
+      "max": 11.798804,
+      "mean": 2.521119,
+      "median": 1.816654,
+      "q25": 1.224946
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.3585447687576537,
+        "dnsmos_sig": 3.1006540826964217,
+        "dnsmos_bak": 2.7058367709789137
+      },
+      "nisqa": {
+        "nisqa_mos": 1.787378,
+        "nisqa_noi": 2.028749,
+        "nisqa_dis": 3.41032,
+        "nisqa_col": 2.945049,
+        "nisqa_loud": 2.639231
+      },
+      "utmosv2": 2.205078125,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "Thai__0231_002_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.693993,
+      "max": 0.693993,
+      "mean": 0.693993
+    },
+    "speaker_switch_time": {
+      "count": 114,
+      "min": 0.00621,
+      "max": 2.625555,
+      "mean": 0.404858,
+      "median": 0.24061,
+      "q25": 0.031717
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.55015427681578,
+        "dnsmos_sig": 3.1221552999639757,
+        "dnsmos_bak": 3.452639284991422
+      },
+      "nisqa": {
+        "nisqa_mos": 2.091335,
+        "nisqa_noi": 3.142902,
+        "nisqa_dis": 3.771593,
+        "nisqa_col": 2.873172,
+        "nisqa_loud": 2.279382
+      },
+      "utmosv2": 1.9287109375,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "Italian__0238_003_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.901149,
+      "max": 0.901149,
+      "mean": 0.901149
+    },
+    "speaker_switch_time": {
+      "count": 42,
+      "min": 0.0064,
+      "max": 2.350909,
+      "mean": 0.322674,
+      "median": 0.289166,
+      "q25": 0.089401
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.538103936900403,
+        "dnsmos_sig": 3.295883689760628,
+        "dnsmos_bak": 3.025550960459617
+      },
+      "nisqa": {
+        "nisqa_mos": 2.246565,
+        "nisqa_noi": 2.81469,
+        "nisqa_dis": 2.081729,
+        "nisqa_col": 2.574489,
+        "nisqa_loud": 3.407668
+      },
+      "utmosv2": 1.994140625,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "eval2-001-DX01C01",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.064512,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.166935,
+      "max": 0.166935,
+      "mean": 0.166935
+    },
+    "speaker_switch_time": {
+      "count": 37,
+      "min": 0.006,
+      "max": 5.24,
+      "mean": 0.591081,
+      "median": 0.3,
+      "q25": 0.1
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.385503763345051,
+        "dnsmos_sig": 1.6886722606693967,
+        "dnsmos_bak": 1.5381574203819766
+      },
+      "nisqa": {
+        "nisqa_mos": 1.263475,
+        "nisqa_noi": 1.8346,
+        "nisqa_dis": 3.196607,
+        "nisqa_col": 1.970523,
+        "nisqa_loud": 1.656703
+      },
+      "utmosv2": 3.033203125,
+      "wada_snr": 9.599337330776276
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O1",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "English__1126_003_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.751324,
+      "max": 0.751324,
+      "mean": 0.751324
+    },
+    "speaker_switch_time": {
+      "count": 237,
+      "min": 0.0,
+      "max": 3.734345,
+      "mean": 0.444149,
+      "median": 0.163896,
+      "q25": 0.039717
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 3.2583573548420777,
+        "dnsmos_sig": 3.60325663613009,
+        "dnsmos_bak": 3.96982001793624
+      },
+      "nisqa": {
+        "nisqa_mos": 3.960557,
+        "nisqa_noi": 3.428899,
+        "nisqa_dis": 4.315516,
+        "nisqa_col": 4.051961,
+        "nisqa_loud": 4.229581
+      },
+      "utmosv2": 2.5078125,
+      "wada_snr": 55.898969957896
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N0"
+  },
+  {
+    "key": "Portuguese__2251_036_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.522627,
+      "max": 0.522627,
+      "mean": 0.522627
+    },
+    "speaker_switch_time": {
+      "count": 105,
+      "min": 0.005263,
+      "max": 1.763155,
+      "mean": 0.139849,
+      "median": 0.015789,
+      "q25": 0.010526
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.479195449791571,
+        "dnsmos_sig": 3.088813100169994,
+        "dnsmos_bak": 3.184863494556248
+      },
+      "nisqa": {
+        "nisqa_mos": 1.954516,
+        "nisqa_noi": 3.372167,
+        "nisqa_dis": 2.410208,
+        "nisqa_col": 2.350164,
+        "nisqa_loud": 2.530368
+      },
+      "utmosv2": 1.650390625,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "eval1-010-DX01C01",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.116173,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.325747,
+      "max": 0.325747,
+      "mean": 0.325747
+    },
+    "speaker_switch_time": {
+      "count": 62,
+      "min": 0.006,
+      "max": 4.03,
+      "mean": 0.626226,
+      "median": 0.33,
+      "q25": 0.11
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.5159928579524236,
+        "dnsmos_sig": 1.9826288965262902,
+        "dnsmos_bak": 1.967158161212325
+      },
+      "nisqa": {
+        "nisqa_mos": 1.013461,
+        "nisqa_noi": 1.806989,
+        "nisqa_dis": 2.84691,
+        "nisqa_col": 1.742613,
+        "nisqa_loud": 1.702314
+      },
+      "utmosv2": 2.232421875,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O2",
+    "speaker similarity": "S1",
+    "speaker turn interval": "T2",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "Spanish__4015_002_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.869611,
+      "max": 0.869611,
+      "mean": 0.869611
+    },
+    "speaker_switch_time": {
+      "count": 301,
+      "min": 0.0,
+      "max": 4.922346,
+      "mean": 0.402058,
+      "median": 0.159996,
+      "q25": 0.033639
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.7091805428721756,
+        "dnsmos_sig": 3.098254033907162,
+        "dnsmos_bak": 3.7211242985984616
+      },
+      "nisqa": {
+        "nisqa_mos": 2.782682,
+        "nisqa_noi": 3.405256,
+        "nisqa_dis": 3.129463,
+        "nisqa_col": 2.827279,
+        "nisqa_loud": 3.402187
+      },
+      "utmosv2": 2.75,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N1"
+  },
+  {
+    "key": "CTS-CN-F2F-2019-11-11-390",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.548244,
+      "max": 0.548244,
+      "mean": 0.548244
+    },
+    "speaker_switch_time": {
+      "count": 182,
+      "min": 0.0,
+      "max": 3.902,
+      "mean": 0.346264,
+      "median": 0.062,
+      "q25": 0.0
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.797855479923101,
+        "dnsmos_sig": 3.6071535589384047,
+        "dnsmos_bak": 3.094360420043737
+      },
+      "nisqa": {
+        "nisqa_mos": 2.599683,
+        "nisqa_noi": 2.077936,
+        "nisqa_dis": 3.839401,
+        "nisqa_col": 3.08796,
+        "nisqa_loud": 3.085563
+      },
+      "utmosv2": 2.474609375,
+      "wada_snr": 13.785990525858388
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N1"
+  },
+  {
+    "key": "Portuguese__2094_015_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.673403,
+      "max": 0.673403,
+      "mean": 0.673403
+    },
+    "speaker_switch_time": {
+      "count": 36,
+      "min": 0.010526,
+      "max": 0.873685,
+      "mean": 0.202851,
+      "median": 0.15,
+      "q25": 0.047368
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 3.131165327871558,
+        "dnsmos_sig": 3.5023919522097566,
+        "dnsmos_bak": 3.9453172147369333
+      },
+      "nisqa": {
+        "nisqa_mos": 3.561707,
+        "nisqa_noi": 3.65347,
+        "nisqa_dis": 3.892943,
+        "nisqa_col": 3.399297,
+        "nisqa_loud": 3.667851
+      },
+      "utmosv2": 2.916015625,
+      "wada_snr": 68.03843657630003
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S3",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N0"
+  },
+  {
+    "key": "Japanese__0236_003_phone",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.643047,
+      "max": 0.643047,
+      "mean": 0.643047
+    },
+    "speaker_switch_time": {
+      "count": 103,
+      "min": 0.0,
+      "max": 10.872229,
+      "mean": 1.0668,
+      "median": 0.016393,
+      "q25": 0.0
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.4548605597791306,
+        "dnsmos_sig": 3.2044842078242155,
+        "dnsmos_bak": 2.9076727010449073
+      },
+      "nisqa": {
+        "nisqa_mos": 2.378561,
+        "nisqa_noi": 2.304615,
+        "nisqa_dis": 3.453534,
+        "nisqa_col": 2.543806,
+        "nisqa_loud": 2.798634
+      },
+      "utmosv2": 1.955078125,
+      "wada_snr": 21.821678421455882
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S2",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "CTS-CN-F2F-2019-11-15-65",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.252799,
+      "max": 0.252799,
+      "mean": 0.252799
+    },
+    "speaker_switch_time": {
+      "count": 439,
+      "min": 0.0,
+      "max": 4.8,
+      "mean": 0.358754,
+      "median": 0.147,
+      "q25": 0.0
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.0176307573822183,
+        "dnsmos_sig": 2.5972404461255247,
+        "dnsmos_bak": 2.487922264703827
+      },
+      "nisqa": {
+        "nisqa_mos": 1.877702,
+        "nisqa_noi": 2.376332,
+        "nisqa_dis": 3.684251,
+        "nisqa_col": 2.333512,
+        "nisqa_loud": 2.023817
+      },
+      "utmosv2": 1.568359375,
+      "wada_snr": 23.944986308590913
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "CTS-CN-F2F-2019-11-15-8",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.188387,
+      "max": 0.188387,
+      "mean": 0.188387
+    },
+    "speaker_switch_time": {
+      "count": 54,
+      "min": 0.0,
+      "max": 4.512,
+      "mean": 0.585889,
+      "median": 0.208,
+      "q25": 0.0
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.1046509924803156,
+        "dnsmos_sig": 2.6484623981176925,
+        "dnsmos_bak": 2.4882409703342816
+      },
+      "nisqa": {
+        "nisqa_mos": 1.987687,
+        "nisqa_noi": 2.199918,
+        "nisqa_dis": 3.683346,
+        "nisqa_col": 2.546382,
+        "nisqa_loud": 2.252505
+      },
+      "utmosv2": 1.8369140625,
+      "wada_snr": 16.212836497209263
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T3",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "1767678865_WjqUr8QfiB_seg7_active",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.130538,
+      "max": 0.236442,
+      "mean": 0.188573
+    },
+    "speaker_switch_time": {
+      "count": 6,
+      "min": 1.00948,
+      "max": 11.190301,
+      "mean": 4.794571,
+      "median": 2.571249,
+      "q25": 2.425168
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.0455222066118526,
+        "dnsmos_sig": 2.7708424909974028,
+        "dnsmos_bak": 2.3501626881367486
+      },
+      "nisqa": {
+        "nisqa_mos": 1.741442,
+        "nisqa_noi": 1.814752,
+        "nisqa_dis": 3.330404,
+        "nisqa_col": 2.647284,
+        "nisqa_loud": 2.417586
+      },
+      "utmosv2": 1.61328125,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O0",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "eval1-012-DX01C01",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.165969,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.2989,
+      "max": 0.2989,
+      "mean": 0.2989
+    },
+    "speaker_switch_time": {
+      "count": 70,
+      "min": 0.0,
+      "max": 2.404,
+      "mean": 0.587543,
+      "median": 0.425,
+      "q25": 0.1935
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.4494068589781255,
+        "dnsmos_sig": 1.89672090539888,
+        "dnsmos_bak": 1.8229915545465172
+      },
+      "nisqa": {
+        "nisqa_mos": 1.449492,
+        "nisqa_noi": 2.065425,
+        "nisqa_dis": 3.498492,
+        "nisqa_col": 2.223644,
+        "nisqa_loud": 1.703742
+      },
+      "utmosv2": 1.49609375,
+      "wada_snr": 13.84224334261257
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O2",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N3"
+  },
+  {
+    "key": "R8009_M8026",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.048079,
+      "num_speakers": {
+        "min": 2,
+        "max": 2,
+        "range": "2-2"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.151543,
+      "max": 0.151543,
+      "mean": 0.151543
+    },
+    "speaker_switch_time": {
+      "count": 198,
+      "min": 0.01,
+      "max": 2.77,
+      "mean": 0.521818,
+      "median": 0.37,
+      "q25": 0.16
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 1.848354346290431,
+        "dnsmos_sig": 2.3704212946051095,
+        "dnsmos_bak": 2.292512709607344
+      },
+      "nisqa": {
+        "nisqa_mos": 2.424738,
+        "nisqa_noi": 2.68245,
+        "nisqa_dis": 4.112066,
+        "nisqa_col": 3.030901,
+        "nisqa_loud": 2.410566
+      },
+      "utmosv2": 1.1279296875,
+      "wada_snr": 0.40974773899999983
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O1",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T1",
+    "acoustic quality": "N2"
+  },
+  {
+    "key": "1765590910_uKOHNdpyc5_seg5_6_7_8_9_10_11_active",
+    "num_speakers": 3,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.018058,
+      "max": 0.203782,
+      "mean": 0.094433
+    },
+    "speaker_switch_time": {
+      "count": 17,
+      "min": 0.060666,
+      "max": 4.824172,
+      "mean": 1.682391,
+      "median": 0.970396,
+      "q25": 0.50364
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.8664512078831343,
+        "dnsmos_sig": 3.3008158226868343,
+        "dnsmos_bak": 3.724356129155656
+      },
+      "nisqa": {
+        "nisqa_mos": 3.161421,
+        "nisqa_noi": 4.035272,
+        "nisqa_dis": 3.47788,
+        "nisqa_col": 3.517311,
+        "nisqa_loud": 4.033656
+      },
+      "utmosv2": 1.1611328125,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P1",
+    "overlap ratio": "O0",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N0"
+  },
+  {
+    "key": "1766192821_kwlU9DyXSt_seg38_active",
+    "num_speakers": 2,
+    "overlap": {
+      "ratio": 0.0,
+      "num_speakers": {
+        "min": 0,
+        "max": 0,
+        "range": "0-0"
+      }
+    },
+    "speaker_similarity": {
+      "min": 0.058066,
+      "max": 0.058066,
+      "mean": 0.058066
+    },
+    "speaker_switch_time": {
+      "count": 17,
+      "min": 0.29281,
+      "max": 8.627205,
+      "mean": 1.550521,
+      "median": 0.704483,
+      "q25": 0.663487
+    },
+    "acoustic_quality_metrics": {
+      "dns_mos": {
+        "dnsmos_ovrl": 2.7956716458938766,
+        "dnsmos_sig": 3.3340079511162175,
+        "dnsmos_bak": 3.588675016635623
+      },
+      "nisqa": {
+        "nisqa_mos": 2.538637,
+        "nisqa_noi": 3.928581,
+        "nisqa_dis": 4.195024,
+        "nisqa_col": 3.478937,
+        "nisqa_loud": 3.857501
+      },
+      "utmosv2": 1.7978515625,
+      "wada_snr": 100.0
+    },
+    "speaker number": "P0",
+    "overlap ratio": "O0",
+    "speaker similarity": "S0",
+    "speaker turn interval": "T0",
+    "acoustic quality": "N1"
+  }
+]

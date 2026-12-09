@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
 """Regenerate ``msbench_eval/data/recordings.jsonl``.
 
-The canonical manifest is derived from the MS-Bench GitHub
-``benchmark/metadata.jsonl``.  The HF release drops the dataset prefix from
-file names and renames the two Real-TSE source labels
-(``中国人__ -> Chinese__``, ``外国人__ -> English__``), so we recompute the
-HF key and verify it is unique.
+Official measurements and condition codes come from HF metadata. Source IDs,
+durations, language, scenario, device and acoustic difficulty are retained from
+the bundled recording context because the official JSON does not include them.
 
 Usage:
-    python tools/build_recordings_manifest.py                 # fetch from GitHub
-    python tools/build_recordings_manifest.py --source path/to/metadata.jsonl
+    python tools/build_recordings_manifest.py                 # fetch from HF
+    python tools/build_recordings_manifest.py --source ../benchmark/metadata.json
 """
 from __future__ import annotations
 
@@ -19,21 +17,12 @@ import sys
 import urllib.request
 from pathlib import Path
 
-DEFAULT_URL = ("https://raw.githubusercontent.com/ASLP-lab/MS-Bench/main/"
-               "benchmark/metadata.jsonl")
-OUT = Path(__file__).resolve().parents[1] / "msbench_eval" / "data" / "recordings.jsonl"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from msbench_eval.data import DEFAULT_RECORDINGS, load_records, merge_hf_metadata
 
-FIELDS = [
-    "recording_id", "source_dataset", "language", "scenario", "recording_device",
-    "duration_seconds", "num_speakers", "overlap_ratio",
-    "speaker_similarity_max", "speaker_switch_q25", "noise_difficulty",
-    "conditions",
-]
-
-
-def hf_key(recording_id: str) -> str:
-    suffix = recording_id.split("::", 1)[1]
-    return suffix.replace("中国人__", "Chinese__").replace("外国人__", "English__")
+DEFAULT_URL = ("https://huggingface.co/datasets/ASLP-lab/MS-Bench/resolve/main/"
+               "metadata/metadata.json")
+OUT = DEFAULT_RECORDINGS
 
 
 def load_source(source: Path | None, url: str) -> list[dict]:
@@ -42,7 +31,7 @@ def load_source(source: Path | None, url: str) -> list[dict]:
     else:
         with urllib.request.urlopen(url, timeout=60) as response:
             text = response.read().decode("utf-8")
-    rows = [json.loads(line) for line in text.splitlines() if line.strip()]
+    rows = json.loads(text)
     if not rows:
         raise SystemExit("source metadata is empty")
     return rows
@@ -52,24 +41,14 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--source", type=Path, default=None,
-                        help="local benchmark/metadata.jsonl (default: fetch from GitHub)")
+                        help="local official metadata.json (default: fetch from HF)")
+    parser.add_argument("--mapping", type=Path, default=DEFAULT_RECORDINGS,
+                        help="existing JSONL recording context for fields absent from HF metadata")
     parser.add_argument("--url", default=DEFAULT_URL)
     parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args()
 
-    rows = load_source(args.source, args.url)
-    manifest = []
-    for row in rows:
-        missing = [f for f in FIELDS if f not in row]
-        if missing:
-            raise SystemExit(f"{row.get('recording_id')}: missing fields {missing}")
-        out = {f: row[f] for f in FIELDS}
-        out["key"] = hf_key(row["recording_id"])
-        manifest.append(out)
-
-    keys = [r["key"] for r in manifest]
-    if len(keys) != len(set(keys)):
-        raise SystemExit("duplicate HF keys after renaming")
+    manifest = merge_hf_metadata(load_source(args.source, args.url), load_records(args.mapping))
     ids = [r["recording_id"] for r in manifest]
     if len(ids) != len(set(ids)):
         raise SystemExit("duplicate recording_ids in source metadata")
