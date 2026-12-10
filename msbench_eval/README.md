@@ -94,9 +94,8 @@ One line per inference unit (whole recording or one chunk). Minimal example:
 - For chunked inference, add `"window": {"start": 0, "end": 300}` (matching
   `units.jsonl`) and emit one line per chunk.
 - Also provide `raw_output` (raw model text) and `diagnostics`
-  (`finish_reason`, token counts, API status, ...) when possible; otherwise
-  repetition-degradation and truncation-based Excluded/Soft-deg decisions
-  cannot be made reliably.
+  (`finish_reason`, token counts, API status, ...). The toolkit uses them for
+  repetition-degradation and truncation-based Excluded/Soft-deg decisions.
 - The model may declare `language` (e.g. `"Portuguese"`) for language
   consistency checks; without it, script detection is used.
 
@@ -148,7 +147,7 @@ msbench-eval score \
 
 When the `prepare` unit manifest is available, add
 `--expected-units ./chunks_5min/units.jsonl`: missing units are counted as
-`no_output` Excluded units (paper-style accounting). Without it, only the
+excluded units with no output (paper-style accounting). Without it, only the
 submitted units are scored and coverage is reported.
 
 Outputs:
@@ -186,13 +185,13 @@ msbench-eval report --results ./results/MyModel --markdown   # paper-style row
 - **WER**: speaker-agnostic (each unit is merged into one SISO stream).
 - Aggregation: `sum(errors) / sum(length)`; DER uses
   `sum(error_time) / sum(scored_speaker_time)` (micro average).
-- **Inference unit** = the audio span submitted in one independent request.
+- **Inference unit** = the audio segment submitted in one independent request.
   Each unit is scored separately; the reference is clipped to `window` and
   rebased.
-- **Excluded units**: units that cannot be scored reliably. Priority:
-  `user_declared` / `hard_refuse` (API refusal) → `hard_maxlen` (token limit /
-  incomplete structure) → `bad_timeline` (`end < start`, etc.) →
-  `no_output` → `bad_format` (text without speaker) → `lang_mismatch`.
+- **Excluded units**: units that are not scored because the output is refused, truncated, malformed,
+  missing, or in the wrong language. See [Inference units and excluded audio](../docs/unit-accounting.md)
+  for the per-system summary. The raw `kind` values are defined in the
+  [I/O specification](docs/io_spec.md).
 - **Soft-degradation units**: parseable outputs with repetition collapse
   (a character repeated ≥20 times, a 2–30 character phrase repeated ≥8 times,
   or repetition continuing to the end of the output); **kept in scoring** and

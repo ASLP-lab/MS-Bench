@@ -1,8 +1,6 @@
 # Evaluation protocol
 
-This document records only protocol details confirmed by the current paper draft and repository data. Unknown details are left explicit.
-
-The executable implementation and input/output contract are in [`msbench_eval/`](../msbench_eval/): see the [toolkit README](../msbench_eval/README.md) and the [I/O specification](../msbench_eval/docs/io_spec.md).
+This document summarizes the evaluation protocol used in MS-Bench. The executable implementation is in [msbench_eval](../msbench_eval/); see the [toolkit README](../msbench_eval/README.md) and the [I/O specification](../msbench_eval/docs/io_spec.md) for the input/output contract.
 
 ## Metrics
 
@@ -18,34 +16,26 @@ The reported values are percentages. Lower is better.
 - Both MOSS-Transcribe-Diarize-Pro and MOSS-Transcribe-Diarize use inputs up to 90 minutes.
 - VibeVoice-ASR accepts inputs up to 60 minutes.
 - SoulX-Transcriber is evaluated on segments up to 5 minutes.
-- Other systems process complete recordings according to the current paper draft.
-- Each independently submitted window is scored against its matching reference window. Speaker IDs are not assumed to remain consistent across independent requests.
+- Other systems process complete recordings according to the paper.
+- Each independently submitted window is scored against its matching reference window.
 
-## Output validity
 
-`Excluded` counts inference units whose output cannot be scored reliably. `Soft Deg.` counts degraded outputs that remain parseable and are retained for scoring. Soft-degradation units are therefore not excluded units.
+## Inference units and output validity
 
-For MOSS-Transcribe-Diarize-Pro, the 15 excluded units comprise 3 API refusals and 12 invalid timestamp outputs. Other systems have no verified reason breakdown in the current repository. The total number of inference units per system is unavailable, so retained-unit percentages are not reported.
+An inference unit is the audio segment submitted in one independent request. Each unit is scored separately.
 
-## Diagnostic definitions
+Excluded units are units that are not scored because the output is missing, truncated, malformed, or in the wrong language. Soft-degradation units are parseable outputs with repetition collapse; they remain in scoring and are reported separately.
 
-- Overlap compares utterances with zero overlap exposure against utterances with at least 50% overlap exposure within the same inference unit.
-- Similarity correlates pairwise speaker similarity with pairwise confusion on completely non-overlapping utterances.
-- Acoustic analysis correlates degradation score `d_N` with `E_lex`, `E_attr`, and `R_time` for non-overlapping utterances away from speaker switches.
-- Turn analysis compares attribution error inside and outside a +/-0.5-second neighborhood around non-overlapping speaker switches.
-- Speaker-number analysis controls for dataset identity and overlap, excludes P3, and does not evaluate SoulX-Transcriber.
+Per-system unit counts and the share of excluded audio are in [Inference units and excluded audio](unit-accounting.md).
 
-Significance markers reproduce Table 2 of the author-confirmed 2026-10-04 draft. The repository does not yet contain the complete statistical-test configuration or confidence intervals.
+## Error attribution
 
-## Details still required for exact reproduction
+The WER numerator is split into lexical and segmentation errors. The alignment and definitions are in [Lexical and segmentation errors](error-attribution.md).
 
-The toolkit documents its own choices for text normalization/tokenization, scoring tools and aggregation; these choices still need to be checked against the paper draft for bit-exact reproduction.
+## Condition-wise analysis
 
-- Model and API version identifiers and evaluation dates
-- Audio resampling and channel-selection commands
-- Text normalization and language-specific tokenization
-- Scoring-tool names and versions
-- Aggregation formula and bootstrap cluster unit
-- Per-system inference-unit manifests
+Condition-wise results compare error rates across overlap, speaker similarity, acoustic quality, speaker turn interval, and speaker number. The definitions follow the paper, and the results are reported in the paper's Table 2.
 
-The standalone toolkit in [`msbench_eval/`](../msbench_eval/) provides an executable scoring implementation; exact reproduction of the paper table still requires the details above.
+## Reproducibility
+
+The scoring backend is pinned to `meeteval==0.4.3` and md-eval-22. Toolkit installation, chunking, prediction format, and scoring commands are documented in the [toolkit README](../msbench_eval/README.md) and the [I/O specification](../msbench_eval/docs/io_spec.md).

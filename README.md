@@ -74,7 +74,7 @@ Acoustic quality is represented by `d_N = 1 - (p_D + p_N) / 2`, where `p_D` and 
 | Doubao-ASR 2.0 | 39.52 | 55.37 | 62.07 | 38.20 | 4 | 26 |
 | SoulX-Transcriber (5-min segments) | 19.42 | 49.16 | 52.60 | 39.96 | 8 | 30 |
 
-DER evaluates diarization (0.5-second collar); cpWER evaluates speaker-attributed transcription; tcpWER adds temporal constraints (5-second collar); WER ignores speaker labels. Excluded units are omitted from scoring, while soft-degradation units remain included; scores therefore reflect different valid-output coverage.
+DER evaluates diarization (0.5-second collar); cpWER evaluates speaker-attributed transcription; tcpWER adds temporal constraints (5-second collar); WER ignores speaker labels. Excluded units are omitted from scoring, while soft-degradation units remain included. See [Inference units and excluded audio](docs/unit-accounting.md) for unit counts and excluded-audio shares.
 
 **MOSS-Transcribe-Diarize-Pro achieves the lowest error on all four metrics**, followed by MOSS-Transcribe-Diarize. MOSS-Transcribe-Diarize and the cascaded system have no excluded units, highlighting the importance of output robustness alongside accuracy. Similar DERs can still mask substantial differences in speaker-attributed transcription, as seen for Qwen3.8-Omni-Flash and pyannote+Qwen3-ASR.
 
@@ -113,6 +113,14 @@ Predictions contain one JSON object per inference unit:
 ```
 
 Metrics are stored as [0,1] fractions in `overall.json` and displayed as percentages. See [`msbench_eval/README.md`](msbench_eval/README.md) for the full workflow and [`msbench_eval/docs/io_spec.md`](msbench_eval/docs/io_spec.md) for the input/output contract, metric settings, and unit-accounting rules.
+
+### Documentation
+
+- [Evaluation protocol](docs/evaluation-protocol.md)
+- [Inference units and excluded audio](docs/unit-accounting.md)
+- [Lexical vs. segmentation errors](docs/error-attribution.md)
+- [Toolkit workflow](msbench_eval/README.md)
+- [I/O specification](msbench_eval/docs/io_spec.md)
 
 ## Condition-wise Analysis
 
