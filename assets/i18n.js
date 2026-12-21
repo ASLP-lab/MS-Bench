@@ -152,6 +152,7 @@ const ZH = {
   "Reference transcript": "参考文本",
   "Speaker labels are local to each model input.": "各模型的说话人编号独立，不代表跨模型的同一个人。",
   "Output available": "有转写结果",
+  "The model reached its output limit. Only complete utterances are shown. This sample was excluded from scoring.": "模型达到输出上限。这里只展示已完整输出的发言，该样例未计分。",
   "Partial or incomplete output": "转写结果不完整",
   "Output has timestamp or model-identity issues": "时间戳或模型信息存在异常",
   "No output available": "暂无转写结果",

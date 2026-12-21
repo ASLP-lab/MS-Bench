@@ -18,19 +18,19 @@ EXPECTED_TIERS = {
     "N": {"N0": 7, "N1": 5, "N2": 25, "N3": 62},
 }
 EXPECTED_SYSTEMS = ["moss_pro", "moss", "qwen_omni", "vibevoice", "pyannote_qwen", "doubao", "soulx"]
-ADDITIONAL_SYSTEMS = ["elevenlabs_scribe_v2", "nemotron_35_transcribe"]
-LEADERBOARD_ONLY = ["dots_scribe_15min"]
+WORD_LEVEL_SYSTEMS = ["elevenlabs_scribe_v2", "nemotron_35_transcribe"]
+ADDITIONAL_SYSTEMS = WORD_LEVEL_SYSTEMS + ["dots_scribe_15min"]
 
 
 def fail(message: str) -> None:
     raise AssertionError(message)
 
 
-def validate_predictions(examples: list[dict]) -> None:
+def validate_predictions(examples: list[dict], leaderboard: list[dict]) -> None:
     data = json.loads((ROOT / 'demo-data/case_predictions.json').read_text(encoding='utf-8'))
-    systems = EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS
-    if [system['id'] for system in data['systems']] != systems:
-        fail('Prediction systems must match the nine audio comparison systems')
+    systems = [row['system_id'] for row in leaderboard]
+    if data['systems'] != [{'id': row['system_id'], 'name': row['system']} for row in leaderboard]:
+        fail('Comparison model IDs and names must match the leaderboard')
     if [case['recording_id'] for case in data['cases']] != [example['recording_id'] for example in examples]:
         fail('Predictions must cover every audio example exactly once and in gallery order')
     for case, example in zip(data['cases'], examples):
@@ -45,6 +45,22 @@ def validate_predictions(examples: list[dict]) -> None:
                 fail(f'{label}: unknown prediction status')
             if output['status'] == 'failed' and (output['segments'] or not output['warnings']):
                 fail(f'{label}: failed inference must explain why it has no transcript')
+            if output['system_id'] == 'dots_scribe_15min':
+                if not output['segments'] or len(output['sources']) != 1:
+                    fail(f'{label}: expected one dots.scribe source covering the audio example')
+                source = output['sources'][0]
+                if source.get('independent_window') is not True or source.get('whole_recording') is not False:
+                    fail(f'{label}: dots.scribe examples must identify their independent input')
+                length = source['source_duration_seconds']
+                start = source['source_start_seconds']
+                offset = case['clip_start_seconds'] - start
+                if not (0 <= offset and offset + case['clip_duration_seconds'] <= length <= 900):
+                    fail(f'{label}: example falls outside the dots.scribe input')
+                partial = source['finish_reason'] == 'length'
+                if source['finish_reason'] not in {'stop', 'length'} or output['status'] != ('partial' if partial else 'available'):
+                    fail(f'{label}: dots.scribe output status differs from its source')
+                if partial and not output['warnings']:
+                    fail(f'{label}: truncated dots.scribe output needs an explanation')
             for segment in output['segments']:
                 index = segment['source_unit']
                 if not isinstance(index, int) or not 0 <= index < len(output['sources']):
@@ -55,7 +71,7 @@ def validate_predictions(examples: list[dict]) -> None:
                 start, end = segment['start'], segment['end']
                 if not all(math.isfinite(time) for time in (start, end)):
                     fail(f'{label}: non-finite prediction interval')
-                point = output['system_id'] in ADDITIONAL_SYSTEMS and end == start
+                point = output['system_id'] in WORD_LEVEL_SYSTEMS and end == start
                 intersects = (0 <= start < case['clip_duration_seconds'] if point else
                               end > start and end > 0 and start < case['clip_duration_seconds'])
                 if segment['valid_timing'] and not intersects:
@@ -91,7 +107,7 @@ def main() -> None:
         fail("Condition distribution does not match the paper")
 
     leaderboard = json.loads((ROOT / "demo-data/leaderboard.json").read_text(encoding="utf-8"))
-    if [row["system_id"] for row in leaderboard] != EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS + LEADERBOARD_ONLY:
+    if [row["system_id"] for row in leaderboard] != EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS:
         fail("Leaderboard must contain the seven paper systems and all three additional evaluations")
     dots = next(row for row in leaderboard if row["system_id"] == "dots_scribe_15min")
     soulx = next(row for row in leaderboard if row["system_id"] == "soulx")
@@ -207,8 +223,8 @@ def main() -> None:
             if not (0 <= window["start"] < window["end"] <= example["clip_duration_seconds"]):
                 fail(f"{recording_id}: invalid listening shortcut interval")
 
-    validate_predictions(examples)
-    print(f"Validated {len(rows)} recordings, {len(leaderboard)} systems, {len(examples)} representative cases, and {len(examples) * len(EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS)} model outputs.")
+    validate_predictions(examples, leaderboard)
+    print(f"Validated {len(rows)} recordings, {len(leaderboard)} systems, {len(examples)} representative cases, and {len(examples) * len(leaderboard)} model outputs.")
 
 
 if __name__ == "__main__":
