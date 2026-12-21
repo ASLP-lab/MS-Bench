@@ -14,6 +14,11 @@
 
 The leaderboard, detailed evaluation results, and Condition Explorer are available on the [demo page](https://aslp-lab.github.io/MS-Bench/).
 
+## News
+
+- **Dec 21, 2026** — We added [**dots.scribe**](https://aslp-lab.github.io/MS-Bench/demo.html#leaderboard) to the overall results.
+- **Nov 10, 2026** — We evaluated **ElevenLabs Scribe v2** and **Nemotron 3.5 Transcribe 30B-A4B** on MS-Bench recordings.
+
 ## Demo Video
 
 <p align="center">
