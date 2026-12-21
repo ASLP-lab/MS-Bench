@@ -19,6 +19,7 @@ EXPECTED_TIERS = {
 }
 EXPECTED_SYSTEMS = ["moss_pro", "moss", "qwen_omni", "vibevoice", "pyannote_qwen", "doubao", "soulx"]
 ADDITIONAL_SYSTEMS = ["elevenlabs_scribe_v2", "nemotron_35_transcribe"]
+LEADERBOARD_ONLY = ["dots_scribe_15min"]
 
 
 def fail(message: str) -> None:
@@ -29,7 +30,7 @@ def validate_predictions(examples: list[dict]) -> None:
     data = json.loads((ROOT / 'demo-data/case_predictions.json').read_text(encoding='utf-8'))
     systems = EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS
     if [system['id'] for system in data['systems']] != systems:
-        fail('Prediction systems must match the leaderboard systems')
+        fail('Prediction systems must match the nine audio comparison systems')
     if [case['recording_id'] for case in data['cases']] != [example['recording_id'] for example in examples]:
         fail('Predictions must cover every audio example exactly once and in gallery order')
     for case, example in zip(data['cases'], examples):
@@ -90,8 +91,21 @@ def main() -> None:
         fail("Condition distribution does not match the paper")
 
     leaderboard = json.loads((ROOT / "demo-data/leaderboard.json").read_text(encoding="utf-8"))
-    if [row["system_id"] for row in leaderboard] != EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS:
-        fail("Leaderboard must contain seven paper systems and two additional evaluations")
+    if [row["system_id"] for row in leaderboard] != EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS + LEADERBOARD_ONLY:
+        fail("Leaderboard must contain the seven paper systems and all three additional evaluations")
+    dots = next(row for row in leaderboard if row["system_id"] == "dots_scribe_15min")
+    soulx = next(row for row in leaderboard if row["system_id"] == "soulx")
+    if soulx["system"] != "SoulX-Transcriber (5-min segments)" or dots["system"] != "dots.scribe (15-min segments)":
+        fail("Segment durations must be visible in both system names")
+    if dots.get("paper_comparable") is not False or dots.get("unit_type") != "segment" or dots.get("max_duration_seconds") != 900:
+        fail("dots.scribe uses independently scored segments up to 15 minutes")
+    if (dots.get("total_units"), dots.get("scored_units"), dots.get("excluded")) != (192, 172, 20):
+        fail("dots.scribe unit counts do not match the evaluation")
+    if "soft_degradation" not in dots or dots["soft_degradation"] is not None:
+        fail("Soft degradation was not assessed for dots.scribe")
+    for metric in ("der", "cpwer", "tcpwer", "wer"):
+        if type(dots.get(metric)) not in (float, int) or not math.isfinite(dots[metric]) or dots[metric] < 0:
+            fail(f"Invalid dots.scribe {metric}")
     if any(row["system"] == "DiaScriber" for row in leaderboard):
         fail("DiaScriber must not appear in the paper main table")
 
@@ -194,7 +208,7 @@ def main() -> None:
                 fail(f"{recording_id}: invalid listening shortcut interval")
 
     validate_predictions(examples)
-    print(f"Validated {len(rows)} recordings, {len(leaderboard)} systems, {len(examples)} representative cases, and {len(examples) * len(leaderboard)} model outputs.")
+    print(f"Validated {len(rows)} recordings, {len(leaderboard)} systems, {len(examples)} representative cases, and {len(examples) * len(EXPECTED_SYSTEMS + ADDITIONAL_SYSTEMS)} model outputs.")
 
 
 if __name__ == "__main__":

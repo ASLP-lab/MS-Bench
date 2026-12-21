@@ -61,7 +61,7 @@
   },
   {
     "system_id": "soulx",
-    "system": "SoulX-Transcriber",
+    "system": "SoulX-Transcriber (5-min segments)",
     "der": 19.42,
     "cpwer": 49.16,
     "tcpwer": 52.6,
@@ -99,5 +99,23 @@
     "tcpwer_scored_recordings": 47,
     "total_recordings": 99,
     "der_source": "native_speaker_activity"
+  },
+  {
+    "system_id": "dots_scribe_15min",
+    "system": "dots.scribe (15-min segments)",
+    "official_url": "https://github.com/studio-dots-ai/dots.scribe",
+    "der": 12.23,
+    "cpwer": 24.63,
+    "tcpwer": 25.97,
+    "wer": 23.5,
+    "excluded": 20,
+    "soft_degradation": null,
+    "paper_comparable": false,
+    "total_recordings": 99,
+    "scored_units": 172,
+    "total_units": 192,
+    "unit_type": "segment",
+    "max_duration_seconds": 900,
+    "der_source": "transcript_intervals"
   }
 ]
