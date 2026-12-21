@@ -8,6 +8,9 @@
   <title>MS-Bench: A Condition-Stratified Multi-Speaker ASR Benchmark</title>
   <link rel="icon" href="assets/mark.svg?v=20261007-demo-layout" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=20261209-hf-metadata">
+  <style>
+    [data-system-id="soulx"] th, [data-system-id="dots_scribe_15min"] th { text-wrap: balance; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -69,9 +72,9 @@
                 <img src="assets/icons/megaphone.svg" alt="" width="19" height="19">
               </span>
             </h2>
-            <time datetime="2026-11-10">Nov 10, 2026</time>
           </header>
-          <p>We evaluated <strong>ElevenLabs Scribe v2</strong> and <strong>Nemotron 3.5 Transcribe 30B-A4B</strong> on MS-Bench recordings.</p>
+          <p><time datetime="2026-12-21">Dec 21, 2026</time> &nbsp; We added <a href="#leaderboard" class="text-link"><strong>dots.scribe</strong></a> to the overall results. We scored each segment independently, with a 15-minute limit.</p>
+          <p><time datetime="2026-11-10">Nov 10, 2026</time> &nbsp; We evaluated <strong>ElevenLabs Scribe v2</strong> and <strong>Nemotron 3.5 Transcribe 30B-A4B</strong> on MS-Bench recordings.</p>
         </section>
 
         <section class="benchmark-introduction section-pad" id="introduction">
@@ -163,7 +166,7 @@
         <section class="leaderboard section-pad" id="leaderboard">
           <header class="section-head">
             <h2>Overall performance</h2>
-            <p class="section-note"><strong>Note:</strong> Seven paper systems and two additional whole-recording evaluations. Lower is better. DER uses a 0.5-second collar and tcpWER uses a 5-second collar.</p>
+            <p class="section-note"><strong>Note:</strong> Seven paper systems, two additional whole-recording evaluations and one segmented evaluation. Lower is better. DER uses a 0.5-second collar and tcpWER uses a 5-second collar.</p>
           </header>
           <div class="performance-findings">
             <p><strong>Accuracy across tasks.</strong> MOSS-Transcribe-Diarize-Pro has the lowest error on all four metrics. Similar diarization scores can still hide large transcription differences: Qwen3.8-Omni-Flash and pyannote+Qwen3-ASR have DERs of 17.97% and 17.35%, but cpWERs of 29.43% and 43.25%.</p>
@@ -186,7 +189,9 @@
             <div>
               <p><b>DER</b>: diarization error with a 0.5-second collar. <b>cpWER</b>: speaker-attributed transcription error under optimal speaker permutation. <b>tcpWER</b>: time-constrained cpWER with a 5-second collar. <b>WER</b>: speaker-agnostic lexical error.</p>
               <p>Metrics use each system's scoreable inference units, so valid subsets may differ. Excluded units cannot be scored reliably. Soft-degradation units remain parseable and are retained.</p>
-              <p>For the two additional systems, soft-degradation counts include scored recordings with clear hallucinations confirmed during transcript review. Each recording counts once.</p>
+              <p>For ElevenLabs and Nemotron, soft-degradation counts include scored recordings with clear hallucinations confirmed during transcript review. Each recording counts once.</p>
+              <p><b>dots.scribe</b> · <span>We scored 172 of 192 segments (87.14% of this run’s audio). Reference timestamps kept utterances intact. Speakers were matched separately within each segment.</span></p>
+              <p>We counted 20 exclusions for dots.scribe. The model reached its output limit on 18 segments and returned invalid JSON on one. One reference had unmatched brackets. Seven recording durations differ from the current release (32.72 hours in this run, 32.63 hours in the release).</p>
             </div>
           </details>
         </section>
@@ -224,7 +229,7 @@
   </div>
 
   <noscript><div class="noscript">Interactive charts require JavaScript. You can still download the <a href="benchmark/metadata.json">benchmark metadata</a> and read the <a href="docs/evaluation-protocol.md">evaluation protocol</a>.</div></noscript>
-  <script src="assets/i18n.js?v=20261110-official-links" defer></script>
-  <script src="assets/app.js?v=20261209-hf-metadata" defer></script>
+  <script src="assets/i18n.js?v=20261221-dots15" defer></script>
+  <script src="assets/app.js?v=20261221-dots15" defer></script>
 </body>
 </html>
