@@ -35,6 +35,7 @@ const SCENARIO_GROUPS = [
   { name: "Classroom interactions", sources: ["Educational content"] }
 ];
 const SPEAKER_COLORS = ["#245f93", "#8a5b65", "#507c70", "#8a744a", "#655c86", "#5e7484", "#8b6750", "#526b92", "#6f7960", "#80627e", "#4e7c83", "#7c6c58", "#596d5e", "#77647f"];
+const DEFAULT_ERROR_SORT = "tcpwer";
 const state = {
   summary: null,
   leaderboard: null,
@@ -46,7 +47,7 @@ const state = {
   metadataPromise: null,
   filters: { P: null, O: null, S: null, T: null, N: null },
   boardView: "overall",
-  sort: { key: "cpwer", direction: "asc" },
+  sort: { key: DEFAULT_ERROR_SORT, direction: "asc" },
   diagnostic: "overlap",
   diagnosticAnimation: null,
   activeAudio: null,
@@ -192,7 +193,7 @@ function sortedLeaderboard(rows) {
 
 function sortHeader(label, key, descendingBetter = false) {
   const active = state.sort.key === key;
-  const arrow = active ? (state.sort.direction === "asc" ? " ↑" : " ↓") : "";
+  const arrow = active && state.boardView === "robustness" ? (state.sort.direction === "asc" ? " ↑" : " ↓") : "";
   return `<th aria-sort="${active ? (state.sort.direction === "asc" ? "ascending" : "descending") : "none"}"><button type="button" class="sort-button" data-sort="${key}" data-default-direction="${descendingBetter ? "desc" : "asc"}">${escapeHTML(label)}${arrow}</button></th>`;
 }
 
@@ -659,7 +660,12 @@ function parseURLState() {
   const analysis = params.get("analysis");
   if (["overlap", "similarity", "acoustic", "turn", "speaker"].includes(analysis)) state.diagnostic = analysis;
   const sort = params.get("sort");
-  if (["system", "der", "cpwer", "tcpwer", "wer"].includes(sort)) state.sort.key = sort;
+  if (state.boardView === "overall") {
+    const valid = ["system", "der", "cpwer", "tcpwer", "wer"].includes(sort);
+    if (!valid || sort !== state.sort.key) {
+      state.sort = { key: valid ? sort : DEFAULT_ERROR_SORT, direction: "asc" };
+    }
+  }
 }
 
 function updateFilterURL() {
@@ -838,10 +844,13 @@ function setupInteractions() {
 
   $("[data-board-toggle]").addEventListener("click", event => {
     const button = event.target.closest("[data-view]");
-    if (!button) return;
+    if (!button || state.boardView === button.dataset.view) return;
     state.boardView = button.dataset.view;
     if (state.boardView === "robustness" && !["excluded", "soft_degradation", "system"].includes(state.sort.key)) state.sort = { key: "excluded", direction: "asc" };
-    if (state.boardView === "overall" && !["der", "cpwer", "tcpwer", "wer", "system"].includes(state.sort.key)) state.sort = { key: "cpwer", direction: "asc" };
+    if (state.boardView === "overall") {
+      state.sort = { key: DEFAULT_ERROR_SORT, direction: "asc" };
+      updateFilterURL();
+    }
     $$('[data-view]', event.currentTarget).forEach(option => {
       const active = option === button;
       option.classList.toggle("active", active);
